@@ -1,0 +1,46 @@
+@use 'sass:color';
+@use 'sass:string';
+
+$colors: (
+  base-color: #1F1F1F,
+  base-secondary: #606060,
+  bg-grey-color: #999999,
+  white: #ffffff,
+  bg-base: #F8F8F8,
+  bg-primary-default: #C6FF47,
+  bg-primary-active: #B5FF0F,
+  bg-primary-disabled: #ECFFC1,
+  bg-accent-orange-soft: #FFE2AC,
+  orange-strong: #DD6702,
+  bg-secondary-default: #1F1F1F,
+  bg-neutral-subtle: #F3F3F3,
+  border-base-default: #F3F3F3,
+  text-disabled: #999,
+  border-interactive-hover: #C3E1FF,
+  border-interactive-default: #6693FC,
+  border-accent-error-default: #FF4A33,
+  accent-error-disabled: #FFB7AD,
+  faint-sd: #727272,
+  bg-accent-error-subtle-disabled: #FFEDEB,
+  bg-neutral-muted: #EDEDED,
+  border-base-negative: #353535,
+  border-base-hover: #E2E2E2,
+  bg-menu: #262626,
+  bg-accent-success-default: #44C882,
+  bg-accent-success-subtle: #EDFCF3,
+  bg-accent-success-soft: #D4F7DF,
+  bg-green-metro: #4AAF50,
+  bg-interactive-subtle: #EDF6FF,
+  bg-interactive-default: #6693FC,
+  bg-interactive-secondary: #6185e0,
+);
+
+@function hexToRGB($hex) {
+  @return color.channel($hex, 'red', $space: rgb),
+    color.channel($hex, 'green', $space: rgb),
+    color.channel($hex, 'blue', $space: rgb);
+}
+
+@function color($color-name, $alpha: 1) {
+  @return rgba(var(--color-#{$color-name}), $alpha);
+}

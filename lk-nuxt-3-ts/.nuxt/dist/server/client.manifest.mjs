@@ -1,0 +1,1 @@
+export { default } from "file:///Users/yurykishko/Desktop/PROGRAMMING_WORK_PROJECTS/%D0%BC%D0%BE%D0%B8%CC%86-%D0%B4%D0%B5%D0%B2%D0%B0%D0%B8%CC%86%D1%81/lk-nuxt-3-ts/node_modules/@nuxt/vite-builder/dist/runtime/client.manifest.mjs"

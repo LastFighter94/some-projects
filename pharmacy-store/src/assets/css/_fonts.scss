@@ -1,0 +1,355 @@
+$base_font_size: 16;
+$font_family_366: 'PT Sans', sans-serif;
+$font_family_gz: Roboto, sans-serif;
+
+@function toRem($size) {
+  @return calc($size / $base_font_size) + rem;
+}
+
+@mixin fontMedExtraSmall {
+  font-size: toRem(10);
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.2;
+}
+@mixin fontSmall($line-height: 1rem) {
+  font-size: toRem(12);
+  font-style: normal;
+  font-weight: 400;
+  line-height: $line-height;
+}
+@mixin fontMedSmall {
+  font-size: toRem(12);
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1rem;
+}
+@mixin fontBoldSmall($line-height: 1rem) {
+  font-size: toRem(12);
+  font-style: normal;
+  font-weight: 700;
+  line-height: $line-height;
+}
+@mixin fontReg13 {
+  font-size: toRem(13);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1rem;
+}
+@mixin fontBold13 {
+  font-size: toRem(13);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1rem;
+}
+@mixin fontCapture($line-height: 1.42) {
+  font-size: toRem(14);
+  font-style: normal;
+  font-weight: 400;
+  line-height: $line-height;
+}
+@mixin fontMedCapture {
+  font-size: toRem(14);
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.42;
+}
+@mixin fontSemiBoldCapture {
+  font-size: toRem(14);
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.42;
+}
+@mixin fontBoldCapture($line-height: 1.42) {
+  font-size: toRem(14);
+  font-style: normal;
+  font-weight: 700;
+  line-height: $line-height;
+}
+@mixin fontBolderCapture {
+  font-size: toRem(14);
+  font-style: normal;
+  font-weight: 900;
+  line-height: 1.42rem;
+}
+@mixin fontRegular15 {
+  font-size: toRem(15);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.33;
+}
+@mixin fontMed15 {
+  font-size: toRem(15);
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.33;
+}
+@mixin fontBold15 {
+  font-size: toRem(15);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.33;
+}
+@mixin fontRegular {
+  font-size: toRem(16);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.5;
+}
+@mixin fontMedRegular($line-height: 1.5) {
+  font-size: toRem(16);
+  font-style: normal;
+  font-weight: 500;
+  line-height: $line-height;
+}
+@mixin fontSemiBoldRegular {
+  font-size: toRem(16);
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.5rem;
+}
+@mixin fontBoldRegular {
+  font-size: toRem(16);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.5rem;
+}
+@mixin fontBolderRegular {
+  font-size: toRem(16);
+  font-style: normal;
+  font-weight: 900;
+  line-height: 1.5;
+}
+@mixin fontRegular17 {
+  font-size: toRem(17);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.5;
+}
+@mixin fontBold17 {
+  font-size: toRem(17);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.5;
+}
+@mixin fontRegH4 {
+  font-size: toRem(18);
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+@mixin fontMedH4 {
+  font-size: toRem(18);
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+@mixin fontBold18 {
+  font-size: toRem(18);
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+@mixin fontReg19 {
+  font-size: toRem(19);
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+@mixin fontBoldH5 {
+  font-size: toRem(19);
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+@mixin fontH4Regular {
+  font-size: toRem(20);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.2;
+}
+@mixin fontH4 {
+  font-size: toRem(20);
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.4;
+}
+@mixin fontBoldH4 {
+  font-size: toRem(20);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.4;
+}
+@mixin fontRegH3Little {
+  font-size: toRem(22);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.36;
+}
+@mixin fontMedH3Little {
+  font-size: toRem(22);
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.36;
+}
+@mixin fontBoldH3Little($line-height: 1.36) {
+  font-size: toRem(22);
+  font-style: normal;
+  font-weight: 700;
+  line-height: $line-height;
+}
+@mixin fontRegularH3 {
+  font-size: toRem(24);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.33;
+}
+@mixin fontMedH3 {
+  font-size: toRem(24);
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.5;
+}
+@mixin fontSemiBoldH3 {
+  font-size: toRem(24);
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.5;
+}
+@mixin fontBoldH3 {
+  font-size: toRem(24);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.33;
+}
+@mixin fontReg25 {
+  font-size: toRem(25);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.29;
+}
+@mixin fontReg26 {
+  font-size: toRem(26);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.29;
+}
+@mixin fontSemiBold26 {
+  font-size: toRem(26);
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.29;
+}
+@mixin fontMedH2 {
+  font-size: toRem(28);
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.29;
+}
+@mixin fontH2 {
+  font-size: toRem(28);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.29;
+}
+@mixin fontRegH2 {
+  font-size: toRem(28);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.29;
+}
+@mixin fontMedH2($line-height: 1.35) {
+  font-size: toRem(28);
+  font-style: normal;
+  font-weight: 500;
+  line-height: $line-height;
+}
+@mixin fontBoldH2 {
+  font-size: toRem(28);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.29;
+}
+@mixin fontMedH1Little {
+  font-size: toRem(32);
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.38;
+}
+@mixin fontBoldH1Little {
+  font-size: toRem(32);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.38;
+}
+@mixin fontMed34 {
+  font-size: toRem(34);
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.3;
+}
+@mixin fontReg34 {
+  font-size: toRem(34);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.3;
+}
+@mixin fontMed34 {
+  font-size: toRem(34);
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.3;
+}
+@mixin fontRegH1() {
+  font-size: toRem(36);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.3;
+}
+@mixin fontMedH1($line-height: 1.33) {
+  font-size: toRem(36);
+  font-style: normal;
+  font-weight: 500;
+  line-height: $line-height;
+}
+@mixin fontH1 {
+  font-size: toRem(36);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.33;
+}
+@mixin fontH1MobileGz {
+  font-size: toRem(28);
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.29;
+}
+@mixin fontH1Mobile366 {
+  font-size: toRem(28);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.29;
+}
+@mixin fontSemiBold43 {
+  font-size: toRem(43);
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.33;
+}
+@mixin fontBold48 {
+  font-size: toRem(48);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.33;
+}
+@mixin fontLargeH1 {
+  font-size: toRem(58);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.33;
+}
+@mixin fontLargeH1Title {
+  font-size: toRem(100);
+  font-style: normal;
+  font-weight: 700;
+}

@@ -1,0 +1,1 @@
+export { dictionariesApi } from './api';

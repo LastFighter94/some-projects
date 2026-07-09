@@ -1,0 +1,72 @@
+nuxt:
+  image:
+    repository: gitlab.flex-infra.ru:5005/frontend/pharmacy-store
+    tag: 366.0.0.21661-366-nuxt
+    pullPolicy: IfNotPresent
+  resources:
+    limits:
+      cpu: 500m
+      memory: 256Mi
+    requests:
+      cpu: 250m
+      memory: 128Mi
+  livenessProbe:
+    enabled: true
+  readinessProbe:
+    enabled: true
+
+nginx:
+  image:
+    repository: gitlab.flex-infra.ru:5005/frontend/pharmacy-store
+    tag: 366.0.0.21661-366-nginx
+    pullPolicy: IfNotPresent
+  resources:
+    limits:
+      cpu: 200m
+      memory: 128Mi
+    requests:
+      cpu: 100m
+      memory: 64Mi
+
+deployments:
+  app:
+    autoscaling:
+      enabled: true
+      minReplicas: 2
+      maxReplicas: 2
+
+ingress:
+  enabled: true
+  className: "nginx"
+  annotations:
+    nginx.ingress.kubernetes.io/proxy-body-size: "128m"
+    nginx.ingress.kubernetes.io/proxy-read-timeout: "3600"
+    nginx.ingress.kubernetes.io/proxy-send-timeout: "3600"
+    nginx.org/client-max-body-size: "128m"
+    nginx.ingress.kubernetes.io/proxy-buffering: "off"
+  hosts:
+    - host: flex-stage-web-366.emoforce.ru
+      paths:
+        - path: /
+          pathType: Prefix
+          
+  tls:
+  - secretName: wildcard-emoforce-cert
+    hosts:
+      - flex-stage-web-366.emoforce.ru
+
+Env:
+  REDIS_HOST: redis-cluster-front-redis-ha-haproxy.redis-cluster-front
+  REDIS_PORT: 6379
+  REGISTRY_PATH: frontend
+  NUXT_THEME: "366"
+  VITE_THEME: "366"
+  NUXT_API_INTERNAL_URL: "http://client-gateway.front:8080"
+  NUXT_RELEASE: ""
+
+NginxEnv:
+  NUXT_PORT: 3000
+  POSTFIX: localhost
+  NUXT_API_INTERNAL_URL: "http://client-gateway.front:8080"
+
+prefix: "366"

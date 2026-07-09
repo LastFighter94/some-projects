@@ -1,0 +1,47 @@
+// добавляет элементу эффект наведения, если на данном устройстве
+// имеется возможность ховера (например,эффект наведения на кнопку)
+// на устройствах без возможности hover ничего не добавится.
+@mixin hover {
+  @media (min-width: 800px) and (orientation: landscape) {
+    &:hover {
+      cursor: pointer;
+      @content;
+    }
+  }
+}
+
+@mixin active {
+  @media (min-width: 800px) and (orientation: landscape) {
+    &:active {
+      @content;
+    }
+  }
+}
+
+// стили на скроллбар
+@mixin scrollbar($handle-color: #E0E2E7, $track-color: transparent) {
+  scrollbar-color: $handle-color $track-color;
+  overflow: scroll;
+
+  @supports (scrollbar-gutter: stable) {
+    overflow: hidden;
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+  }
+
+  &::-webkit-scrollbar {
+    width: var(--scroll-width);
+  }
+
+  &::-webkit-scrollbar-track {
+    background: $track-color;
+    border-radius: 30px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: transparent;
+    border-radius: 30px;
+    box-shadow: inset 0 0 0 3px $handle-color;
+    border: 3px solid transparent;  /* отступ вокруг бегунка */
+  }
+}

@@ -1,0 +1,61 @@
+import { OrderItemType } from '@/entities/checkout';
+import { ProductIdPageData } from '../our-model';
+
+export const defaultProductPage: ProductIdPageData = {
+  title: '',
+  available: false,
+  shortTitle: '',
+  breadcrumbs: [],
+  ospBreadcrumb: null,
+  deliveryAvailable: false,
+  chips: [],
+  gallery: [],
+  certificates: [],
+  productOptions: [],
+  ospUrl: '',
+  attributes: {
+    all: {},
+    groups: {
+      specification: [],
+      instruction: [],
+      main: [],
+      warnings: [],
+    },
+  },
+  description: '',
+  allowedPrices: [],
+  selectedPrice: null,
+  stocks: [],
+  stores: null,
+  stock: 0,
+  bonuses: 0,
+  recipeChip: null,
+  id: '',
+  type: OrderItemType.PRODUCT,
+  url: '',
+  usefulInfo: {
+    releaseForm: {
+      max: 0,
+      min: 0,
+      total: 0,
+    },
+    activeIngredient: {
+      max: 0,
+      min: 0,
+      total: 0,
+    },
+  },
+  activeIngredient: {
+    name: '',
+    url: '',
+  },
+  seoFacets: [],
+  code: '',
+  extId: '',
+  barcodes: [],
+  products: [],
+  aiSummary: '',
+  relCanonical: '',
+  seoDescription: '',
+  seoTitle: '',
+};

@@ -1,0 +1,15 @@
+$weights: (100, 200, 300, 400, 500, 600, 800);
+
+@each $weight in $weights {
+  .font-weight-#{$weight} {
+    font-weight: #{$weight};
+  }
+}
+
+$font-size: (8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 20);
+
+@each $size in $font-size {
+  .font-size-#{$size} {
+    font-size: #{$size}px;
+  }
+}

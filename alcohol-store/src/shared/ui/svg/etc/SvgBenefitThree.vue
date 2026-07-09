@@ -1,0 +1,56 @@
+<template>
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="42"
+    height="42"
+    viewBox="0 0 42 42"
+    fill="none"
+  >
+    <circle
+      cx="14.9519"
+      cy="27.7346"
+      r="13.3269"
+      fill="white"
+      stroke="#716B78"
+      stroke-width="1.5"
+    />
+    <circle
+      cx="20.321"
+      cy="21.6787"
+      r="14.1648"
+      fill="white"
+      stroke="#716B78"
+      stroke-width="1.5"
+    />
+    <circle
+      cx="25.6902"
+      cy="15.6228"
+      r="14.6843"
+      fill="white"
+      stroke="#716B78"
+      stroke-width="1.5"
+    />
+    <path
+      d="M20.0898 21.2224L31.2891 10.0232"
+      stroke="#716B78"
+      stroke-width="1.5"
+      stroke-linecap="round"
+    />
+    <circle
+      cx="21.9774"
+      cy="11.9107"
+      r="1.88752"
+      stroke="#716B78"
+      stroke-width="1.5"
+    />
+    <circle
+      cx="29.4012"
+      cy="19.3349"
+      r="1.88752"
+      stroke="#716B78"
+      stroke-width="1.5"
+    />
+  </svg>
+</template>
+
+<script setup lang="ts"></script>

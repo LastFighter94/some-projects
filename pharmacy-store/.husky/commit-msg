@@ -1,0 +1,41 @@
+#!/usr/bin/env bash
+set -e
+
+declare -r COMMIT_MESSAGE=$(< $1);
+declare -r BRANCH_NAME=$(git branch --show-current);
+declare -r DAYOFWEEK=$(/bin/date +%V);
+
+
+RED='\033[0;31m';
+GREEN='\033[0;32m';
+NC='\033[0m'; # No Color
+RELEASE_BRANCH="release-$DAYOFWEEK";
+
+# Все проверки пройдены
+echo "COMMIT_MESSAGE $COMMIT_MESSAGE"
+echo "BRANCH_NAME $BRANCH_NAME"
+
+# Проверяем, соответствует ли имя ветки паттерну feature/[число]
+if ! [[ "$BRANCH_NAME" =~ ^feature\/[0-9]+$ ]]; then
+  echo -e "$RED Ошибка: теперь ветки должны называться только так 'feature/[number]'. $NC"
+  echo "Пример: feature/123"
+  exit 1
+fi
+
+
+# Проверяем, начинается ли сообщение коммита с названия ветки
+if ! [[ "$COMMIT_MESSAGE" =~ ^"$BRANCH_NAME" ]]; then
+  echo -e "$RED Ошибка: Название коммита должно содержать название ветки. $NC"
+  echo -e "$GREEN Текущая ветка: $BRANCH_NAME $NC"
+  echo -e "$GREEN Название коммита: $COMMIT_MESSAGE $NC"
+  echo -e "$GREEN Должно быть так: git commit -m '$BRANCH_NAME $COMMIT_MESSAGE' $NC"
+  exit 1
+fi
+
+
+echo -e "$GREEN Создать MR в релизную ветку $NC";
+echo -e "$GREEN https://gitlab.flex-infra.ru/frontend/pharmacy-store/-/merge_requests/new?utf8=%E2%9C%93&merge_request%5Bsource_branch%5D=$BRANCH_NAME&merge_request%5Btarget_branch%5D=$RELEASE_BRANCH $NC";
+
+# Все проверки пройдены
+echo "👍 Ветка и коммит валидны"
+exit 0

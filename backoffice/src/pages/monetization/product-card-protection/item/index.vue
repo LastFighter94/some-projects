@@ -1,0 +1,296 @@
+<template>
+  <catalogTemplatePageItem
+    :is-disabled-save-button="!isValidForm"
+    :is-loading="isLoading"
+    without-background
+    :is-create-page="!isEdit"
+    @save="onSave"
+    @cancel="cancelClicked"
+  >
+    <div :class="b('columns')">
+      <div :class="b('column')">
+        <formInput
+          v-model:value="form.id"
+          :class="b('item')"
+          tooltip-text="1"
+          :placeholder="$t('page.product-card-protection-item.generated')"
+          :label="$t('page.product-card-protection-item.id')"
+          disabled
+        />
+
+        <div :class="b('row-block')">
+          <formDatepicker
+            v-model:value="form.dateFrom"
+            :label="$t('page.product-card-protection-item.period')"
+            :placeholder="$t('page.product-card-protection-item.from')"
+          />
+
+          <formDatepicker
+            v-model:value="form.dateTo"
+            :placeholder="$t('page.product-card-protection-item.to')"
+          />
+        </div>
+
+        <formSelect
+          v-model:value="form.locale"
+          :label="$t('page.product-card-protection-item.locale')"
+          :error-message="errorMessages['locale']"
+          :class="b('item')"
+          tooltip-text="1"
+          disabled
+          placeholder="Будет выбрано автоматически"
+          :rules="rules.locale"
+          :options="localeOptions"
+          :is-loading="isLoadingLocale"
+          @blur="validationTouch('locale')"
+        />
+      </div>
+      <div :class="b('column')">
+        <formSwitcher
+          :label="$t('page.product-card-protection-item.activity')"
+          v-model:value="form.isActive"
+        />
+      </div>
+    </div>
+
+    <div :class="b('island')">
+      <div :class="b('title')">
+        {{ $t('page.product-card-protection-item.product') }}
+
+        <uiTooltip
+          :class="b('tooltip')"
+          text="1"
+          width=""
+          max-width="350px"
+        />
+      </div>
+
+      <addProductsForm
+        v-model:values="productIds"
+        :view="AddProductsFormViews.secondary"
+        product-key="rootId"
+        table-with-delete
+        single-choose
+        without-label
+        @update:values="onUpdateProductId"
+        @update:product-values="onUpdateProductValue"
+      />
+    </div>
+  </catalogTemplatePageItem>
+
+  <cancelFormModal
+    v-if="isCancelModalVisible"
+    v-model:visible="isCancelModalVisible"
+    :title="cancelFormModalText.title"
+    :subtitle="cancelFormModalText.subtitle"
+    @cancel="goBack"
+    @continue="isCancelModalVisible = false"
+  />
+</template>
+
+<script setup lang="ts">
+import { computed, ref, onMounted } from 'vue';
+import { useRoute, useRouter } from 'vue-router';
+import { catalogTemplatePageItem } from '@/components/templates/template-page-item';
+import { translate } from '@/utils/i18n.ts';
+import { CREATE_MODE } from '@/router/model.ts';
+import { useStyle } from '@/utils/style.ts';
+import api from '@/api';
+import { useStatusToastStore } from '@/features/base/status-toast';
+import { formInput } from '@/components/form/input';
+import { formSelect } from '@/components/form/select';
+import { initVuelidate } from '@/utils/validations';
+import { formSwitcher } from '@/components/form/switcher';
+import { useLocaleOptions } from '@/composables/sync-data-options/useLocaleOptions';
+import { composableParams } from '@/pages/content/model';
+import { formDatepicker } from '@/components/form/datepicker';
+import { addProductsForm } from '@/pages/shared/add-products-form';
+import { AddProductsFormViews } from '@/pages/shared/add-products-form/model';
+import { LocaleInfo } from '@/api/generated/cms';
+import { uiTooltip } from '@/components/ui/tooltip';
+import { useIsEditedForm } from '@/composables/is-edited-form';
+import { cancelFormModal } from '@/pages/shared/cancel-form-modal';
+import { ProductDto } from '@/api/generated/product';
+
+const { b } = useStyle('product-card-protected');
+
+const toastStore = useStatusToastStore();
+
+const route = useRoute();
+const router = useRouter();
+const isCancelModalVisible = ref(false);
+
+const form = ref<{
+  id: undefined;
+  productId: string;
+  dateFrom: string;
+  dateTo: string;
+  locale: LocaleInfo;
+  isActive: boolean;
+}>({
+  id: undefined,
+  productId: '',
+  dateFrom: '',
+  dateTo: '',
+  locale: {},
+  isActive: true,
+});
+
+const productIds = ref<string[]>([]);
+
+const rules = {
+  locale: ['required'],
+};
+
+const { isLoadingLocale, fetchLocaleOptions, localeOptions } = useLocaleOptions();
+
+const { isValidForm, errorMessages, validationTouch, touchForm } = initVuelidate(rules, form);
+const { setEditedData, isEdited } = useIsEditedForm();
+
+const isLoading = ref(false);
+
+const isEdit = computed(() => {
+  return route.params.id !== CREATE_MODE;
+});
+
+const cancelFormModalText = computed(() => {
+  let title = 'Отменить добавление категории?';
+  let subtitle = 'Вы уверены, что хотите выйти?';
+
+  if (isEdited.value && isEdit.value) {
+    title = 'Выйти без сохранения изменений?';
+    subtitle = 'Все несохраненные изменения будут удалены. Вы уверены, что хотите выйти?';
+  }
+
+  return {
+    title,
+    subtitle,
+  };
+});
+
+function cancelClicked() {
+  setEditedData(form.value);
+
+  if (isEdited.value) {
+    isCancelModalVisible.value = true;
+  } else {
+    router.back();
+  }
+}
+
+function goBack() {
+  router.back();
+}
+
+async function onSave() {
+  if (!touchForm()) {
+    return;
+  }
+
+  let successToastText = translate('page.product-card-protection-item.toastCreated');
+  let errorToastText = translate('page.product-card-protection-item.toastErrorCreated');
+
+  isLoading.value = true;
+
+  try {
+    const { id } = route.params;
+
+    if (id !== CREATE_MODE) {
+      successToastText = translate('page.product-card-protection-item.toastUpdated');
+      errorToastText = translate('page.product-card-protection-item.toastErrorUpdated');
+
+      await api.cms.productCardProtection.updateProtection(id as string, form.value);
+    } else {
+      await api.cms.productCardProtection.createProtection(form.value);
+    }
+
+    toastStore.addToast({ title: successToastText });
+
+    cancelClicked();
+  } catch (error) {
+    // eslint-disable-next-line
+    console.error(error);
+
+    toastStore.addToast({ title: errorToastText, isError: true });
+  } finally {
+    isLoading.value = false;
+  }
+}
+
+async function onUpdateProductId([id]: string[]) {
+  form.value.productId = id;
+}
+
+// TODO: добавить обработчик
+// eslint-disable-next-line
+async function onUpdateProductValue(_product: ProductDto[]) {
+  //
+}
+
+onMounted(async () => {
+  const { id } = route.params;
+
+  fetchLocaleOptions(composableParams);
+
+  if (id !== CREATE_MODE) {
+    try {
+      isLoading.value = true;
+
+      const { data } = await api.cms.topCategoryProduct.getTopCategoryProductById(id as string);
+
+      // @ts-ignore
+      form.value = data;
+    } catch (error) {
+      // eslint-disable-next-line no-console
+      console.log(error);
+    } finally {
+      isLoading.value = false;
+    }
+  }
+
+  setEditedData(form.value);
+});
+
+</script>
+
+<style scoped lang="scss">
+.product-card-protected {
+  &__columns {
+    display: grid;
+    gap: 64px;
+    grid-template-columns: 1fr 1fr;
+    background-color: color('white');
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 20px;
+  }
+
+  &__item {
+    margin-bottom: 24px;
+  }
+
+  &__row-block {
+    max-width: 640px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column-gap: 8px;
+    margin-bottom: 24px;
+    align-items: flex-end;
+  }
+
+  &__island {
+    padding: 20px 24px;
+    background-color: color('white');
+    border-radius: 12px;
+    margin-bottom: 20px;
+  }
+
+  &__title {
+    @include fontBold20;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    margin-bottom: 24px;
+  }
+}
+</style>

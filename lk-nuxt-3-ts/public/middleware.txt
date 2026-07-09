@@ -1,0 +1,15 @@
+// import { useGlobalStore } from '~/entities/stores/globStore/store.ts';
+// import { routerName } from '~/router/model.ts';
+//
+// export default defineNuxtRouteMiddleware(() => {
+//   const globalStore = useGlobalStore();
+//
+//   if (!globalStore.getTokenValue) {
+//     return navigateTo({ name: routerName.HOME });
+//   }
+//
+//   // будет нормально работать, но через cookie
+//   return undefined;
+// });
+
+в папку src/middleware/auth.global.ts

@@ -1,0 +1,246 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/noto-sans";
+@import "@fontsource-variable/playfair-display";
+@import "styles/utils.css";
+
+@custom-variant dark (&:is(.dark *));
+@custom-variant light (&:not(.dark *));
+
+html {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  /* Make <body> the scroll container (instead of <html>). Radix dropdowns/
+     selects lock scroll on <body> and add a compensating margin; if <html> is
+     the scroller that compensation is spurious and shifts the layout. Scrolling
+     on <body> keeps the compensation correct, and the stable gutter avoids any
+     residual shift on pages with no scrollbar. */
+  height: 100%;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+}
+
+p {
+  margin: 0;
+}
+
+@theme inline {
+  --font-heading: "Playfair Display Variable", serif;
+  --font-sans: "Inter Variable", sans-serif;
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-card-bg: var(--card-bg);
+  --color-card-border: var(--card-border);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --color-heading: var(--heading);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-success-border: var(--success-border);
+  --color-surface: var(--surface);
+  --color-1: var(--text-1);
+  --color-2: var(--text-2);
+  --color-success-light: var(--success-light);
+  --color-error-light: var(--error-light);
+  --color-trending-bg: var(--trending-bg);
+  --color-progress-bg: var(--progress-bg);
+  --color-table-header-bg: var(--table-header-bg);
+  --color-table-bg: var(--table-bg);
+  --color-table-border: var(--table-border);
+  --color-header-button-bg: var(--header-button-bg);
+  --color-status-green-bg: var(--status-green-bg);
+  --color-status-green: var(--status-green);
+  --color-status-blue-bg: var(--status-blue-bg);
+  --color-chart-icon: var(--chart-icon);
+  --color-chart-grid: var(--chart-grid);
+  --color-select-border: var(--select-border);
+  --color-select-bg: var(--select-bg);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+  --radius-sm-6: 6px;
+  --radius-md-8: 8px;
+  --radius-xl-14: 14px;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #0a0a0a;
+  --card: #f4f6f9;
+  --card-bg: var(--card);
+  --card-border: var(--border);
+  --card-foreground: #0a0a0a;
+  --popover: #ffffff;
+  --popover-foreground: #0a0a0a;
+  --primary: #4d70fa;
+  --primary-foreground: #ffffff;
+  --secondary: #f4f6f9;
+  --secondary-foreground: #0a0a0a;
+  --muted: #f4f6f9;
+  --muted-foreground: #737373;
+  --accent: #dfecff;
+  --accent-foreground: #4d70fa;
+  --destructive: #dc2626;
+  --border: #f2f2f2;
+  --input: #e5e5e5;
+  --ring: #4d70fa;
+  --chart-1: #0092ff;
+  --chart-2: #7300ff;
+  --chart-3: #009e1d;
+  --chart-4: #cd0202;
+  --chart-5: #4d70fa;
+  --heading: #111827;
+  --success: #008b7c;
+  --success-foreground: #effdfa;
+  --success-border: #96f7e4;
+  --radius: 0.875rem;
+  --sidebar: #f4f6f9;
+  --sidebar-foreground: #0a0a0a;
+  --sidebar-primary: #4d70fa;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #dfecff;
+  --sidebar-accent-foreground: #4d70fa;
+  --sidebar-border: #e5e5e5;
+  --sidebar-ring: #4d70fa;
+  --surface: #f5f5f5;
+  --text-1: var(--muted-foreground);
+  --text-2: var(--muted-foreground);
+  --success-light: var(--chart-3);
+  --error-light: var(--chart-4);
+  --trending-bg: var(--sidebar-accent);
+  --progress-bg: var(--primary);
+  --table-header-bg: var(--card);
+  --table-bg: var(--background);
+  --table-border: var(--border);
+  --header-button-bg: var(--background);
+  --status-green-bg: var(--success-foreground);
+  --status-green: var(--success);
+  --status-blue-bg: #ced8ff;
+  --chart-icon: var(--muted-foreground);
+  --chart-grid: var(--input);
+  --select-border: var(--sidebar-border);
+  --select-bg: var(--background);
+}
+
+.dark {
+  --background: #0f1117;
+  --foreground: #f0f2ff;
+  --card: #1a1d27;
+  --card-bg: linear-gradient(180deg, #222536, #161824);
+  --card-border: var(--muted);
+  --card-foreground: #ffffff;
+  --popover: #1a1d27;
+  --popover-foreground: #ffffff;
+  --primary: #4d70fa;
+  --primary-foreground: #ffffff;
+  --secondary: #1e2235;
+  --secondary-foreground: #f0f2ff;
+  --muted: #222636;
+  --muted-foreground: #8b90a8;
+  --accent: #1c2d5a;
+  --accent-foreground: #7ea8fa;
+  --destructive: #ff4444;
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: #4d70fa;
+  --chart-1: #0092ff;
+  --chart-2: #7300ff;
+  --chart-3: #009e1d;
+  --chart-4: #ff4444;
+  --chart-5: #7ea8fa;
+  --heading: #f0f2ff;
+  --success: #00c4a9;
+  --success-foreground: #0a2a27;
+  --success-border: #2d6b64;
+  --sidebar: #1a1d27;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #4d70fa;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #1c2d5a;
+  --sidebar-accent-foreground: #7ea8fa;
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: #4d70fa;
+  --surface: #1e2235;
+  --text-1: #f8fafc;
+  --text-2: #737f8b;
+  --success-light: #b7ffad;
+  --error-light: #ff9494;
+  --trending-bg: #475569;
+  --progress-bg: #637ff1;
+  --table-header-bg: var(--muted);
+  --table-bg: #161824;
+  --table-border: var(--muted);
+  --header-button-bg: #334155;
+  --status-green-bg: #3e4f59;
+  --status-green: #8bf7dc;
+  --status-blue-bg: #2a3045;
+  --chart-icon: #cbd5e1;
+  --chart-grid: #31374d;
+  --select-border: var(--muted);
+  --select-bg: var(--table-bg);
+}
+
+@keyframes preview-install-ring {
+  from {
+    stroke-dashoffset: 56.55;
+  }
+  to {
+    stroke-dashoffset: 6;
+  }
+}
+
+.preview-install-ring-progress {
+  animation: preview-install-ring 2s ease-in-out infinite;
+}
+
+.preview-install-ring-progress-once {
+  animation: preview-install-ring 2s ease-in-out forwards;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  html {
+    @apply font-sans;
+  }
+}

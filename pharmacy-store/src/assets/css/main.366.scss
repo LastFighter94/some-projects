@@ -1,0 +1,64 @@
+@font-face {
+  font-family: 'PT Sans';
+  src:
+    url('public/fonts/pt-sans/pt-sans_regular.woff2') format('woff2'),
+    url('public/fonts/pt-sans/pt-sans_regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PT Sans';
+  src:
+    url('public/fonts/pt-sans/pt-sans_bold.woff2') format('woff2'),
+    url('public/fonts/pt-sans/pt-sans_bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+/* dear-joe - dear-joe/DearJoe 4 W00 Reg Pro */
+@font-face {
+  font-family: 'DearJoe';
+  src:
+    url('public/fonts/dear-joe/dearjoe-italic.woff') format('woff'),
+    url('public/fonts/dear-joe/dearjoe-italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: normal;
+  font-display: swap;
+}
+/* Futura PT */
+@font-face {
+  font-family: 'Futura PT';
+  src:
+    url('public/fonts/futura/FuturaPTBook.woff') format('woff'),
+    url('public/fonts/futura/FuturaPTBook.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Futura PT';
+  src:
+    url('public/fonts/futura/FuturaPTMedium.woff') format('woff'),
+    url('public/fonts/futura/FuturaPTMedium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+/* Jost */
+@font-face {
+  font-family: 'Jost';
+  src:
+          url('public/fonts/jost/Jost-Regular.woff') format('woff'),
+          url('public/fonts/jost/Jost-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: 'PT Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: color(mine-shaft);
+}

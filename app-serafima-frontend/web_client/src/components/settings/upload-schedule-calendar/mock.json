@@ -1,0 +1,3843 @@
+{
+	"2024-12-01": [
+		{
+			"object_type": "Документ",
+			"object_id": 760,
+			"object_name": "План выработки тек. мес. (ДПКГ)",
+			"object_filename": "Плановое задание на производство продукци ИНК",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Яцков И. В.",
+					"email": "yackov_iv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Гордеев О.А.",
+					"email": "gordeev_oa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 770,
+			"object_name": "График добычи, график закачки, график сжигания) на тек. мес.( ПТД ДДУС)",
+			"object_filename": "График по добыче газа",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Романов В.Ю.",
+					"email": "romanov_vu@irkutskoil.ru"
+				},
+				{
+					"name": "Боков И.С.",
+					"email": "bokov_is@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 771,
+			"object_name": "График добычи, график закачки, график сжигания) на тек. мес.( ПТД ДДУС)",
+			"object_filename": "График по закачке газа",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Романов В.Ю.",
+					"email": "romanov_vu@irkutskoil.ru"
+				},
+				{
+					"name": "Боков И.С.",
+					"email": "bokov_is@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 772,
+			"object_name": "График добычи, график закачки, график сжигания) на тек. мес.( ПТД ДДУС)",
+			"object_filename": "График сжигания",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Романов В.Ю.",
+					"email": "romanov_vu@irkutskoil.ru"
+				},
+				{
+					"name": "Боков И.С.",
+					"email": "bokov_is@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 780,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "График бурения разведочных и поисковых скважин на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Борисов А. И.",
+					"email": "borisov_ai@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 790,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "График бурения эксплуатационных скважин на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Борисов А. И.",
+					"email": "borisov_ai@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 800,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Технологические режимы работы добывающего и нагнетательного фонда скважин",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Мартынов В. А.",
+					"email": "martynov_va@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 810,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Сведения об ограничении генерирующих мощностей, сетей, подстанций на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Пленков Э. Р.",
+					"email": "plenkov_er@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 820,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Предварительный перечень скважин под обвязку",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Старков А. А.",
+					"email": "starkov_aa@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 830,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Перечень ТОП-30 скважин для проведения оптимизаций",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Дырдин М. Г.",
+					"email": "dyrdin_mg@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 840,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "График оптимизации работы УЭЦН на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Дырдин М. Г.",
+					"email": "dyrdin_mg@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 850,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Прогноз текущих ремонтов нефтяных и водозаборных скважин на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Дырдин М. Г.",
+					"email": "dyrdin_mg@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 860,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Предварительный перечень прогнозных дебитов по ВНС, прогнозных приемистостей по ППД",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Карпов А. С.",
+					"email": "karpov_as@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 870,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Планируемый уровень естественного истощения пласта",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Малиновский А.А.",
+					"email": "malinovsky_aa@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 880,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "График переводов в ППД на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Пшеничный А. И.",
+					"email": "pshenichnyi_ai@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 890,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Предварительный перечень ГТМ на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Поляков С. В.",
+					"email": "polyakov_sv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 900,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Предварительный график ГРП на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Проскурнин С. А.",
+					"email": "proskurnin_sa@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 910,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Справка по техническим ограничениям для системы ППД на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Берсенев И. Н.",
+					"email": "bersenev_in@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 920,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Форма для анализа инфраструктуры для выполнения ГТМ",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Нурисламов А. Т.",
+					"email": "nurislamov_at@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 930,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Перечень нагнетательных скважин с режимами работы",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Пшеничный А. И.",
+					"email": "pshenichnyi_ai@irkutskoil.ru"
+				},
+				{
+					"name": "Сумин П. А.",
+					"email": "sumin_pa@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 940,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Анализ инфраструктуры для выполнения ГТМ (даты готовности системы энергообеспечения)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Чепурко С. С.",
+					"email": "chepurko_ss@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 950,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Справки по техническим ограничениям закачки ПНГ и ПГ на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Яцков И. В.",
+					"email": "yackov_iv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 960,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "График плановых остановок на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Гробов К. В.",
+					"email": "grobov_kv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 970,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Перечень ГТМ с анализом готовности инфраструктуры",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Нурисламов А. Т.",
+					"email": "nurislamov_at@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 980,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "График вывоза УВС на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Нурисламов А. Т.",
+					"email": "nurislamov_at@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 990,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "График движения бригад ТКРС  на 3 месяца (предварительный), проведение совещания по рассмотрению",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Галлямов Э. Р.",
+					"email": "gallyamov_er@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 1000,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Итоговый перечень прогнозных дебитов по ВНС",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Карпов А. С.",
+					"email": "karpov_as@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 1020,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Итоговый график движения бригад ТКРС на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Галлямов Э. Р.",
+					"email": "gallyamov_er@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 1030,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "График ГДИ на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Ким В.Ю.",
+					"email": "kim_vy@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 1040,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Перечень ГТМ на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Поляков С. В.",
+					"email": "polyakov_sv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 1050,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Перечень ГРП на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Проскурнин С. А.",
+					"email": "proskurnin_sa@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 1060,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "График обвязок скважин на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Старков А. А.",
+					"email": "starkov_aa@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 1070,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "График добычи и закачки воды на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Романов В.Ю.",
+					"email": "romanov_vu@irkutskoil.ru"
+				},
+				{
+					"name": "Боков И.С.",
+					"email": "bokov_is@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 1080,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "График добычи УВС на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Романов В.Ю.",
+					"email": "romanov_vu@irkutskoil.ru"
+				},
+				{
+					"name": "Боков И.С.",
+					"email": "bokov_is@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 1090,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "График добычи и закачки газа на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Романов В.Ю.",
+					"email": "romanov_vu@irkutskoil.ru"
+				},
+				{
+					"name": "Боков И.С.",
+					"email": "bokov_is@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 1100,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Перечень ГТМ (с датами запуска) на 3 месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Романов В.Ю.",
+					"email": "romanov_vu@irkutskoil.ru"
+				},
+				{
+					"name": "Боков И.С.",
+					"email": "bokov_is@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 1110,
+			"object_name": "План добычи объемов УВС тек. мес. (ДДУС)",
+			"object_filename": "Презентация по планированию объемов добычи УВС, закачки рабочего агента в пласт",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Романов В.Ю.",
+					"email": "romanov_vu@irkutskoil.ru"
+				},
+				{
+					"name": "Боков И.С.",
+					"email": "bokov_is@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "ДФ",
+			"object_id": 10,
+			"object_name": "ДФ 01",
+			"object_fullname": "ДФ_01. План бурения перспективного фонда скважин",
+			"object_entity": "df01_entity",
+			"object_dept_owner": "УГиР",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Рогозина А.Е.",
+					"email": "rogozina_ae@irkutskoil.ru"
+				}
+			],
+			"object_it_responsible_list": [
+				{
+					"name": "Снегирёв Н.В.",
+					"email": "snegirev_nv@irkutskoil.ru"
+				},
+				{
+					"name": "Каримов Н.Е.",
+					"email": "Karimov_NE@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "Aleshina_TD@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Базаров Н.В.",
+					"email": "Bazarov_NV@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-02": [
+		{
+			"object_type": "Документ",
+			"object_id": 630,
+			"object_name": "ДФ_04 (ДИПиМ)",
+			"object_filename": "ДФ04_из_расчетов_1.3_ч",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Малиновский А.А.",
+					"email": "malinovsky_aa@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Малиновский А.А.",
+					"email": "malinovsky_aa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 640,
+			"object_name": "Сетевой (тех. режим газа на след. период) (ДПРГП)  ",
+			"object_filename": "ТР_Производственная программа_Ma",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Загородских И.А.",
+					"email": "zagorodskikh_ia@irkutskoil.ru"
+				},
+				{
+					"name": "Эккерт А.Ю.",
+					"email": "ekkert_ay@irkutskoil.ru"
+				},
+				{
+					"name": "Хохряков В.К.",
+					"email": "hohryakov_vk@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Яцков И.В.",
+					"email": "yackov_iv@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 650,
+			"object_name": "Сетевой (тех. режим газа на след. период) (ДПРГП)  ",
+			"object_filename": "ТР_Производственная программа_Ya",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Загородских И.А.",
+					"email": "zagorodskikh_ia@irkutskoil.ru"
+				},
+				{
+					"name": "Эккерт А.Ю.",
+					"email": "ekkert_ay@irkutskoil.ru"
+				},
+				{
+					"name": "Хохряков В.К.",
+					"email": "hohryakov_vk@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Яцков И.В.",
+					"email": "yackov_iv@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 660,
+			"object_name": "Скорректированные бюджетные заявки (тек. + след.) УГиР",
+			"object_filename": "БЗ в 1С:УПП УГиР",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Труфанова М.Г.",
+					"email": "trufanova_mg@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Бурдаков Д.А.",
+					"email": "burdakov_da@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 670,
+			"object_name": "Скорректированные бюджетные заявки (тек. + след.) УВЛ, УТТ",
+			"object_filename": "БЗ в 1С:УПП УВЛ, УТТ",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Гуруленко А.А.",
+					"email": "gurulenko_aa@irkutskoil.ru"
+				},
+				{
+					"name": "Короткова Т.М.",
+					"email": "korotkova@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Чупраков А.А.",
+					"email": "chuprakov@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 680,
+			"object_name": "Скорректированные бюджетные заявки (тек. + след.) БГИ",
+			"object_filename": "БЗ в 1С:УПП БГИ",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Овсянников В.В.",
+					"email": "ovsyannikov_vv@irkutskoil.ru"
+				},
+				{
+					"name": "Кабанов А.Н.",
+					"email": "kabanov_an@irkutskoil.ru"
+				},
+				{
+					"name": "Петухова О.Н.",
+					"email": "petuhova_on@irkutskoil.ru"
+				},
+				{
+					"name": "Марьина Е.И.",
+					"email": "maryina_ei@irkutskoil.ru"
+				},
+				{
+					"name": "Кац А.Ф.",
+					"email": "kac_af@irkutskoil.ru"
+				},
+				{
+					"name": "Тоняев С.Н.",
+					"email": "tonyaev_sn@irkutskoil.ru"
+				},
+				{
+					"name": "Короедова М.В.",
+					"email": "koroedova_mv@irkutskoil.ru"
+				},
+				{
+					"name": "Евсеенко А.В.",
+					"email": "evseenko_av@irkutskoil.ru"
+				},
+				{
+					"name": "Саидов А.А.",
+					"email": "saidov_aa@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-03": [
+		{
+			"object_type": "Документ",
+			"object_id": 590,
+			"object_name": "МЭР (ДИПиМ)",
+			"object_filename": "Отчет о работе нефтяных скважин по предприятию Иркутская нефтяная компания",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Малиновский А.А.",
+					"email": "malinovsky_aa@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Малиновский А.А.",
+					"email": "malinovsky_aa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 600,
+			"object_name": "МЭР (ДИПиМ)",
+			"object_filename": "Отчет о работе газовых скважин по предприятию Иркутская нефтяная компания",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Малиновский А.А.",
+					"email": "malinovsky_aa@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Малиновский А.А.",
+					"email": "malinovsky_aa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 620,
+			"object_name": "ДФ_32 тек. мес. (ДПКГ)",
+			"object_filename": "ДФ_32 Газ и газопереработка",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Петухова О.Н.",
+					"email": "petuhova_on@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Гордеев О.А.",
+					"email": "gordeev_oa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "ДФ",
+			"object_id": 20,
+			"object_name": "ДФ 02",
+			"object_fullname": "ДФ_02. График строительства КП и коммуникаций",
+			"object_entity": "df02_entity",
+			"object_dept_owner": "ДСУ",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Левченко М.С.",
+					"email": "levchenko_ms@irkutskoil.ru"
+				}
+			],
+			"object_it_responsible_list": [
+				{
+					"name": "Иванов П.А.",
+					"email": "ivanov.pa2@irkutskoil.ru"
+				},
+				{
+					"name": "Каримов Н.Е.",
+					"email": "Karimov_NE@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "Aleshina_TD@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Базаров Н.В.",
+					"email": "Bazarov_NV@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-04": [
+		{
+			"object_type": "ДФ",
+			"object_id": 30,
+			"object_name": "ДФ 03",
+			"object_fullname": "ДФ_03. План-график строительства скважин",
+			"object_entity": "df03_entity",
+			"object_dept_owner": "УГиР",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Свистун А.Б.",
+					"email": "svistun_ab@irkutskoil.ru"
+				}
+			],
+			"object_it_responsible_list": [
+				{
+					"name": "Иов Р.В.",
+					"email": "iov_rv@irkutskoil.ru"
+				},
+				{
+					"name": "Каримов Н.Е.",
+					"email": "Karimov_NE@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "Aleshina_TD@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Базаров Н.В.",
+					"email": "Bazarov_NV@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-05": [],
+	"2024-12-06": [
+		{
+			"object_type": "Документ",
+			"object_id": 560,
+			"object_name": "Мастер-файл (первый мес. прогноза из сетевого графика) (ДИПиМ)",
+			"object_filename": "Мастер файл",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Малиновский А.А.",
+					"email": "malinovsky_aa@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Малиновский А.А.",
+					"email": "malinovsky_aa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": " aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 570,
+			"object_name": "План добычи объемов УВС (3+10)",
+			"object_filename": "УГиР_План",
+			"object_status": 0,
+			"object_responsible_list": [
+				{
+					"name": "Свистун А.Б",
+					"email": "svistun_ab@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Малиновский А.А.",
+					"email": "malinovsky_aa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 580,
+			"object_name": "План добычи объемов УВС (3+10)",
+			"object_filename": "СГ_Сравнение с М-08",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Свистун А.Б",
+					"email": "svistun_ab@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Малиновский А.А.",
+					"email": "malinovsky_aa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": " aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 585,
+			"object_name": "Бюджетная модель текущего мониторинга  (ДКУОиА)",
+			"object_filename": "Бюджетная модель",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Лебедева О.С.",
+					"email": "lebedeva_os@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Лебедева О.С.",
+					"email": "lebedeva_os@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": " aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "ДФ",
+			"object_id": 40,
+			"object_name": "ДФ 04",
+			"object_fullname": "ДФ_04. График ГТМ",
+			"object_entity": "df04_entity",
+			"object_dept_owner": "УГиР",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Свистун А.Б.",
+					"email": "svistun_ab@irkutskoil.ru"
+				}
+			],
+			"object_it_responsible_list": [
+				{
+					"name": "Иов Р.В.",
+					"email": "iov_rv@irkutskoil.ru"
+				},
+				{
+					"name": "Каримов Н.Е.",
+					"email": "Karimov_NE@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "Aleshina_TD@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Базаров Н.В.",
+					"email": "Bazarov_NV@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-07": [],
+	"2024-12-08": [
+		{
+			"object_type": "ДФ",
+			"object_id": 50,
+			"object_name": "ДФ 06",
+			"object_fullname": "ДФ_06. План по добыче УВС по месторождениям",
+			"object_entity": "df06_entity",
+			"object_dept_owner": "УГиР",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Свистун А.Б.",
+					"email": "svistun_ab@irkutskoil.ru"
+				}
+			],
+			"object_it_responsible_list": [
+				{
+					"name": "Иов Р.В.",
+					"email": "iov_rv@irkutskoil.ru"
+				},
+				{
+					"name": "Каримов Н.Е.",
+					"email": "Karimov_NE@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "Aleshina_TD@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Базаров Н.В.",
+					"email": "Bazarov_NV@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "ДФ",
+			"object_id": 60,
+			"object_name": "ДФ 07",
+			"object_fullname": "ДФ_07. План по добыче и закачке газа по месторождениям",
+			"object_entity": "df07_entity",
+			"object_dept_owner": "УГиР",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Свистун А.Б.",
+					"email": "svistun_ab@irkutskoil.ru"
+				}
+			],
+			"object_it_responsible_list": [
+				{
+					"name": "Иов Р.В.",
+					"email": "iov_rv@irkutskoil.ru"
+				},
+				{
+					"name": "Каримов Н.Е.",
+					"email": "Karimov_NE@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "Aleshina_TD@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Базаров Н.В.",
+					"email": "Bazarov_NV@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "ДФ",
+			"object_id": 70,
+			"object_name": "ДФ 08",
+			"object_fullname": "ДФ_08. План по добыче и закачке воды по месторождениям",
+			"object_entity": "df08_entity",
+			"object_dept_owner": "УГиР",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Свистун А.Б.",
+					"email": "svistun_ab@irkutskoil.ru"
+				}
+			],
+			"object_it_responsible_list": [
+				{
+					"name": "Иов Р.В.",
+					"email": "iov_rv@irkutskoil.ru"
+				},
+				{
+					"name": "Каримов Н.Е.",
+					"email": "Karimov_NE@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "Aleshina_TD@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Базаров Н.В.",
+					"email": "Bazarov_NV@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-09": [
+		{
+			"object_type": "Документ",
+			"object_id": 470,
+			"object_name": "ГпоС (ДПР, ДПРГП)",
+			"object_filename": "ГПОС",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Малиновский А.А.",
+					"email": "malinovsky_aa@irkutskoil.ru"
+				},
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Малиновский А.А.",
+					"email": "malinovsky_aa@irkutskoil.ru"
+				},
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 480,
+			"object_name": "План/факт по ОРЕХ (Power BI  с комм.) ДППиОЭ",
+			"object_filename": "Факторный анализ отклонений по себестоимости",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Быстрицкий А.Р.",
+					"email": "bystrickiy_ra@irkutskoil.ru"
+				},
+				{
+					"name": "Нестерова Т.В.",
+					"email": "nesterova_tv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Быстрицкий А.Р.",
+					"email": "bystrickiy_ra@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 490,
+			"object_name": "ДФ_16.",
+			"object_filename": "ДФ_16. Календарный план капитального строительства",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Горюнов А.В.",
+					"email": "gordeeva_ea@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Максимов Г.Л.",
+					"email": "maksimov_gl@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 500,
+			"object_name": "План финансирования по объектам БИПД (ОПКВ)",
+			"object_filename": "ДФ_16. Календарный план капитального строительства",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Гордеева Е.А.",
+					"email": "gordeeva_ea@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Максимов Г.Л.",
+					"email": "maksimov_gl@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 510,
+			"object_name": "Нормативы OPEX для ФЭМ (ДЭ)",
+			"object_filename": "Нормативы операцонных затрат для ФЭМ (Форма И_27 ИПР)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Трофимов Н.В.",
+					"email": "trofimov_nv@irkutskoil.ru"
+				},
+				{
+					"name": "Попов В.В.",
+					"email": "popov_vv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Нестерова Т.В.",
+					"email": "nesterova_tv@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 520,
+			"object_name": "План/факт по ОРЕХ (ДЭ)",
+			"object_filename": "Бюджет операционных затрат",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Литвинцева Е.Е.",
+					"email": "litvinceva_ee@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Нестерова Т.В.",
+					"email": "nesterova_tv@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 530,
+			"object_name": "САPЕХ бурения (ОЭАСС)",
+			"object_filename": "Бюджета строительства скважин",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Алексеева Ю.В.",
+					"email": "alekseeva_yv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Малясова О.А.",
+					"email": "malyasova_oa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 540,
+			"object_name": "САPЕХ бурения (ОЭАСС)",
+			"object_filename": "Отчет о стоимости строительства скважин",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Алексеева Ю.В.",
+					"email": "alekseeva_yv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Малясова О.А.",
+					"email": "malyasova_oa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 550,
+			"object_name": "Нормативы по бурению для ФЭМ (ОЭАСС)",
+			"object_filename": "Нормативы капитальных затрат на строительство скважин для ФЭМ",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Алексеева Ю.В.",
+					"email": "alekseeva_yv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Малясова О.А.",
+					"email": "malyasova_oa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 750,
+			"object_name": "График дат поставки/график поставки (УМТО)",
+			"object_filename": "Профиль снабжения объекта",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Невмержицкий С.П.",
+					"email": "nevmerzhitskij_sp@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Михайлов С.А.",
+					"email": "Mikhailov_S@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-10": [
+		{
+			"object_type": "Документ",
+			"object_id": 440,
+			"object_name": "График СРР (ДГРР)",
+			"object_filename": "График СРР (ДГРР)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Санин С.С.",
+					"email": "sanin_ss@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Санин С.С.",
+					"email": "sanin_ss@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 445,
+			"object_name": "Предварительный график плановых остановов (ЦИТС)",
+			"object_filename": "График плановых остановов (ЦИТС)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Сагалов Д.Н.",
+					"email": "sagalov_dn@irkutskoil.ru"
+				},
+				{
+					"name": "Гробов К.В.",
+					"email": "grobov_kv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Снопов Р.Е.",
+					"email": "snopov_re@irkutskoil.ru"
+				},
+				{
+					"name": "Зотов Д.А.",
+					"email": "zotov_da@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 450,
+			"object_name": "Статус и прогноз по отводам (прогноз по всем кустам) ",
+			"object_filename": "Таблица готовности_аренда",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Собчак Н.А.",
+					"email": "sobchak_na@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Петрухин К.Ю.",
+					"email": "petrukhin_ky@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 460,
+			"object_name": "Справка ограничений с промысла (ЦИТС) для газа через ДПКГ",
+			"object_filename": "Справка по техническим ограничениям оборудования",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Яцков И.В.",
+					"email": "yackov_iv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Гордеев О.А.",
+					"email": "gordeev_oa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-11": [
+		{
+			"object_type": "Документ",
+			"object_id": 420,
+			"object_name": "CAPEX перспективы (ДППиИОП)",
+			"object_filename": "Формат защиты",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Козлов А.А.",
+					"email": "kozlov@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Прудников А.Е.",
+					"email": "prudnikov_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 430,
+			"object_name": "CAPEX перспективы (ДППиИОП)",
+			"object_filename": "CAPEX перспективы",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Козлов А.А.",
+					"email": "kozlov@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Прудников А.Е.",
+					"email": "prudnikov_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-12": [
+		{
+			"object_type": "Документ",
+			"object_id": 360,
+			"object_name": "Результаты ГКИ скважин (ДИД)",
+			"object_filename": "Реестр ГКИ",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Ким В.Ю.",
+					"email": "kim_vy@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Ким В.Ю.",
+					"email": "kim_vy@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 400,
+			"object_name": "Ограничения на работы скважин (ПТД ДДУС/ДИД ЯГМ)",
+			"object_filename": "Ограничения по работе скважин",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Романов В.Ю.",
+					"email": "romanov_vu@irkutskoil.ru"
+				},
+				{
+					"name": "Боков И.С.",
+					"email": "bokov_is@irkutskoil.ru"
+				},
+				{
+					"name": "Шишкин Ю.Н.",
+					"email": "shishkin_yn@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Бурдаков Д.А.",
+					"email": "burdakov_da@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 410,
+			"object_name": "Рекомбинации состава выдаваемо сырья  (ДПКГ)",
+			"object_filename": "Рекомбинации состава выдаваемо сырья ",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Иванов А.В.",
+					"email": "ivanov.av12@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Гордеев О.А.",
+					"email": "gordeev_oa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 610,
+			"object_name": "Потокол защиты ГТМ (ДДУС)",
+			"object_filename": "протокол НТС добычи и газа c положительным решением по изменению ПП, рассылается всем участникам НТС",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 1120,
+			"object_name": "ДФ_32 «ПГ+переработка» предыдущего месяца (ДПКГ)",
+			"object_filename": "ДФ_32 Газ и газопереработка",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Петухова О.Н.",
+					"email": "petuhova_on@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Хмель П.А.",
+					"email": "Khmel_PA@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 1130,
+			"object_name": "ДФ_32 «ПНГ» предыдущего месяца (ГПП ДПКГ)",
+			"object_filename": "ДФ_32 Газ и газопереработка",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Петухова О.Н.",
+					"email": "petuhova_on@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Хмель П.А.",
+					"email": "Khmel_PA@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-13": [
+		{
+			"object_type": "Документ",
+			"object_id": 270,
+			"object_name": "ДФ_00 (ДПР+ДГРР)",
+			"object_filename": "ДФ_00 (ДПР+ДГРР)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Рогозина А.Е.",
+					"email": "rogozina_ae@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Санин С.С.",
+					"email": "sanin_ss@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 275,
+			"object_name": "Баланс загрузки установок тек. мес. (ДПКГ)",
+			"object_filename": "Баланс загрузки установок (ДПКГ)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Гордеев О.А.",
+					"email": "gordeev_oa@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Яцков И.В.",
+					"email": "yackov_iv@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 280,
+			"object_name": "ДФ_01 (ДПР+ДГРР)",
+			"object_filename": "ДФ_01 (ДПР+ДГРР)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Рогозина А.Е.",
+					"email": "rogozina_ae@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Санин С.С.",
+					"email": "sanin_ss@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 290,
+			"object_name": "Движение запасов на текущий ГДБУ (ДПР+ДГРР, консолидация ДИПиМ)",
+			"object_filename": "УГиР_Движение запасов",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Малиновский А.А.",
+					"email": "malinovsky_aa@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Шиляев А.П.",
+					"email": "shilyaev_ap@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 300,
+			"object_name": "Баланс загрузки установок тек. мес. (ДПРГП)",
+			"object_filename": "Баланс загрузки установок (ДПРГП)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Гордеев О.А.",
+					"email": "gordeev_oa@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Яцков И.В.",
+					"email": "yackov_iv@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 310,
+			"object_name": "Баланс загрузки установок тек. Мес. (ДПКГ)",
+			"object_filename": "Баланс загрузки установок",
+			"object_status": 0,
+			"object_responsible_list": [
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Гордеев О.А.",
+					"email": "gordeev_oa@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Яцков И.В.",
+					"email": "yackov_iv@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 320,
+			"object_name": "ДФ_02 (ДСУ)",
+			"object_filename": "ДФ_02 План - график строительства кустовых площадок и коридоров коммуникаций",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Левченко М.С.",
+					"email": "levchenko_ms@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Келин А.Г.",
+					"email": "kelin_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 330,
+			"object_name": "ДФ_32 след. период (ДПКГ)",
+			"object_filename": "ДФ_32 Газ и газопереработка",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Петухова О.Н.",
+					"email": "petuhova_on@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Гордеев О.А.",
+					"email": "gordeev_oa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 340,
+			"object_name": "Предварительная фин. модель ФЭМ (ДСПиОИП)",
+			"object_filename": "БЭиФ_Фин. модель (Report_FM)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Плотников В.А.",
+					"email": "plotnikov_va@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Сикиржицкий С.А.",
+					"email": "sas@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 350,
+			"object_name": "Протокол НТС перспективы, включая мероприятия по развитию",
+			"object_filename": "Протокол НТС секции Перспективое планирование и проектирование",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Козлов А.А.",
+					"email": "kozlov@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Прудников А.Е.",
+					"email": "prudnikov_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 370,
+			"object_name": "Обеспеченность ПНГ (график добычи, график закачки, график сжигания) на тек. мес. ПТД ДДУС",
+			"object_filename": "График по добыче газа",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Романов В.Ю.",
+					"email": "romanov_vu@irkutskoil.ru"
+				},
+				{
+					"name": "Боков И.С.",
+					"email": "bokov_is@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 380,
+			"object_name": "Обеспеченность ПНГ (график добычи, график закачки, график сжигания) на тек. мес. ПТД ДДУС",
+			"object_filename": "График по закачке газа",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Романов В.Ю.",
+					"email": "romanov_vu@irkutskoil.ru"
+				},
+				{
+					"name": "Боков И.С.",
+					"email": "bokov_is@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 390,
+			"object_name": "Обеспеченность ПНГ (график добычи, график закачки, график сжигания) на тек. мес. ПТД ДДУС",
+			"object_filename": "График сжигания",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Романов В.Ю.",
+					"email": "romanov_vu@irkutskoil.ru"
+				},
+				{
+					"name": "Боков И.С.",
+					"email": "bokov_is@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-14": [
+		{
+			"object_type": "Документ",
+			"object_id": 250,
+			"object_name": "Сетевой (тех. режим газа на тек. мес.) (ДПРГП)  ",
+			"object_filename": "Предварительный СГ на следующий месяц  Ya",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Загородских И.А.",
+					"email": "zagorodskikh_ia@irkutskoil.ru"
+				},
+				{
+					"name": "Эккерт А.Ю.",
+					"email": "ekkert_ay@irkutskoil.ru"
+				},
+				{
+					"name": "Хохряков В.К.",
+					"email": "hohryakov_vk@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 260,
+			"object_name": "Сетевой (тех. режим газа на тек. мес.) (ДПРГП)  ",
+			"object_filename": "Предварительный СГ на следующий месяц Ma",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Загородских И.А.",
+					"email": "zagorodskikh_ia@irkutskoil.ru"
+				},
+				{
+					"name": "Эккерт А.Ю.",
+					"email": "ekkert_ay@irkutskoil.ru"
+				},
+				{
+					"name": "Хохряков В.К.",
+					"email": "hohryakov_vk@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-15": [
+		{
+			"object_type": "Документ",
+			"object_id": 220,
+			"object_name": "Паспорта УН (ежеквартально)",
+			"object_filename": "Паспорт УН/Кластера",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Фан С.Д.",
+					"email": "fan_sd@irkutskoil.ru"
+				},
+				{
+					"name": "Дроздов А.М.",
+					"email": "drozdov_am@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Прудников А.Е.",
+					"email": "prudnikov_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 230,
+			"object_name": "Предварительный план выработки (тек. мес.) ДПКГ",
+			"object_filename": "Плановое задание на производство продукции ИНК",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Яцков И. В.",
+					"email": "yackov_iv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Гордеев О.А.",
+					"email": "gordeev_oa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 240,
+			"object_name": "Фин. модель (БЭиФ, БГИ, УГиР, БРП)",
+			"object_filename": "БЭиФ_Фин. модель (Report_FM)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Плотников В.А.",
+					"email": "plotnikov_va@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Сикиржицкий С.А.",
+					"email": "sas@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-16": [
+		{
+			"object_type": "ДФ",
+			"object_id": 80,
+			"object_name": "ДФ 16",
+			"object_fullname": "ДФ_16. Календарный план Капитального строительства",
+			"object_entity": "df16_entity",
+			"object_dept_owner": "Департамент по подготовке и организации производства",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Изосимов М.Н.",
+					"email": "izosimov_mn@irkutskoil.ru"
+				}
+			],
+			"object_it_responsible_list": [
+				{
+					"name": "Гулевич А.А.",
+					"email": "gulevich_aa@irkutskoil.ru"
+				},
+				{
+					"name": "Каримов Н.Е.",
+					"email": "Karimov_NE@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "Aleshina_TD@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Базаров Н.В.",
+					"email": "Bazarov_NV@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "ДФ",
+			"object_id": 90,
+			"object_name": "ВР",
+			"object_fullname": "Временные решения",
+			"object_entity": "ts01_entity",
+			"object_dept_owner": "Департамент по подготовке и организации производства",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Изосимов М.Н.",
+					"email": "izosimov_mn@irkutskoil.ru"
+				}
+			],
+			"object_it_responsible_list": [
+				{
+					"name": "Гулевич А.А.",
+					"email": "gulevich_aa@irkutskoil.ru"
+				},
+				{
+					"name": "Каримов Н.Е.",
+					"email": "Karimov_NE@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "Aleshina_TD@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Базаров Н.В.",
+					"email": "Bazarov_NV@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-17": [],
+	"2024-12-18": [
+		{
+			"object_type": "Документ",
+			"object_id": 210,
+			"object_name": "Тех. режим скважин (ДИД)",
+			"object_filename": "Тех. режим скважин (ДИД/ЯГМ)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Новиков Ю.В.",
+					"email": "novikov_yv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Новиков Ю.В.",
+					"email": "novikov_yv@irkutskoil.ru"
+				},
+				{
+					"name": "Аюшинов С.П.",
+					"email": "ayushinov_sp@irkutskoil.ru"
+				},
+				{
+					"name": "Греков Г.В.",
+					"email": "grekov_gv@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 215,
+			"object_name": "Тех. режим скважин (ДИД)",
+			"object_filename": "Тех. режим скважин (ДИД/ИГМ)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Греков Г.В.",
+					"email": "grekov_gv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Новиков Ю.В.",
+					"email": "novikov_yv@irkutskoil.ru"
+				},
+				{
+					"name": "Аюшинов С.П.",
+					"email": "ayushinov_sp@irkutskoil.ru"
+				},
+				{
+					"name": "Греков Г.В.",
+					"email": "grekov_gv@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 216,
+			"object_name": "Тех. режим скважин (ДИД)",
+			"object_filename": "Тех. режим скважин (ДИД/СГМ)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Аюшинов С.П.",
+					"email": "ayushinov_sp@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Новиков Ю.В.",
+					"email": "novikov_yv@irkutskoil.ru"
+				},
+				{
+					"name": "Аюшинов С.П.",
+					"email": "ayushinov_sp@irkutskoil.ru"
+				},
+				{
+					"name": "Греков Г.В.",
+					"email": "grekov_gv@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-19": [
+		{
+			"object_type": "Документ",
+			"object_id": 0,
+			"object_name": "ТЕСТ",
+			"object_filename": "ТЕСТ",
+			"object_status": 0,
+			"object_responsible_list": [
+				{
+					"name": "Ашроева Н.В.",
+					"email": "Ashroeva_NV@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Ашроева Н.В.",
+					"email": "Ashroeva_NV@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-20": [
+		{
+			"object_type": "Документ",
+			"object_id": 10,
+			"object_name": "ДФ_03 График бурения",
+			"object_filename": "ДФ_03 График строительства скважин",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Борисов А.И.",
+					"email": "borisov_ai@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Петрухин К.Ю.",
+					"email": "petrukhin_ky@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 20,
+			"object_name": "Ограничения ДФ_25 (ДДУС)",
+			"object_filename": "БГИ_Ограничения_ДФ_25",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Быстрицкий А.Р.",
+					"email": "bystrickiy_ra@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Быстрицкий А.Р.",
+					"email": "bystrickiy_ra@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 30,
+			"object_name": "Расчет маржинальности (ДКУОиА)",
+			"object_filename": "Расчет маржинальности",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Лебедева О.С.",
+					"email": "lebedeva_os@irkutskoil.ru"
+				},
+				{
+					"name": "Черошников М.В.",
+					"email": "cheroshnikov_mp@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Лебедева О.С.",
+					"email": "lebedeva_os@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 40,
+			"object_name": "Рейтинг скважин (ДСПиОИП)",
+			"object_filename": "Рентабельность действующего фонда",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Мазихин А.С.",
+					"email": "mazihin_as@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Сикиржицкий С.А.",
+					"email": "sas@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-21": [
+		{
+			"object_type": "Документ",
+			"object_id": 50,
+			"object_name": "Проект сквозного рейтинга ГТМ для СГ (ДИД) ",
+			"object_filename": "Проект сквозного рейтинга ГТМ для СГ (ДИД/ЯГМ)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Новиков Ю.В.",
+					"email": "novikov_yv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Новиков Ю.В.",
+					"email": "novikov_yv@irkutskoil.ru"
+				},
+				{
+					"name": "Аюшинов С.П.",
+					"email": "ayushinov_sp@irkutskoil.ru"
+				},
+				{
+					"name": "Греков Г.В.",
+					"email": "grekov_gv@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 51,
+			"object_name": "Проект сквозного рейтинга ГТМ для СГ (ДИД) ",
+			"object_filename": "Проект сквозного рейтинга ГТМ для СГ (ДИД/ИГМ)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Греков Г.В.",
+					"email": "grekov_gv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Новиков Ю.В.",
+					"email": "novikov_yv@irkutskoil.ru"
+				},
+				{
+					"name": "Аюшинов С.П.",
+					"email": "ayushinov_sp@irkutskoil.ru"
+				},
+				{
+					"name": "Греков Г.В.",
+					"email": "grekov_gv@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 52,
+			"object_name": "Проект сквозного рейтинга ГТМ для СГ (ДИД) ",
+			"object_filename": "Проект сквозного рейтинга ГТМ для СГ (ДИД/СГМ)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Аюшинов С.П.",
+					"email": "ayushinov_sp@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Новиков Ю.В.",
+					"email": "novikov_yv@irkutskoil.ru"
+				},
+				{
+					"name": "Аюшинов С.П.",
+					"email": "ayushinov_sp@irkutskoil.ru"
+				},
+				{
+					"name": "Греков Г.В.",
+					"email": "grekov_gv@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-22": [],
+	"2024-12-23": [],
+	"2024-12-24": [
+		{
+			"object_type": "Документ",
+			"object_id": 60,
+			"object_name": "График плановых остановов (ЦИТС)",
+			"object_filename": "График плановых остановов (ЦИТС)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Сагалов Д.Н.",
+					"email": "sagalov_dn@irkutskoil.ru"
+				},
+				{
+					"name": "Гробов К.В.",
+					"email": "grobov_kv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Снопов Р.Е.",
+					"email": "snopov_re@irkutskoil.ru"
+				},
+				{
+					"name": "Зотов Д.А.",
+					"email": "zotov_da@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 70,
+			"object_name": "График КРС (ДВРиС)",
+			"object_filename": "График движения бригад на три месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Галлямов Э.Р.",
+					"email": "gallyamov_er@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Малинин Д.С.",
+					"email": "malinin_ds@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 80,
+			"object_name": "График исследования (ДИД)",
+			"object_filename": "Гидродинамических и геофизических исследований, замеров дебита нефти, конденсата, газа (потеря добычи)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Ким В.Ю.",
+					"email": "kim_vy@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Ким В.Ю.",
+					"email": "kim_vy@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-25": [
+		{
+			"object_type": "Документ",
+			"object_id": 90,
+			"object_name": "Справка ограничений с промысла (ЦИТС) для газа через ДПКГ",
+			"object_filename": "Справка по техническим ограничениям оборудования",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Яцков И.В.",
+					"email": "yackov_iv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Гордеев О.А.",
+					"email": "gordeev_oa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 91,
+			"object_name": "Финальный график КРС (ДВРиС)",
+			"object_filename": " График движения бригад на три месяца",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Галлямов Э.Р.",
+					"email": "gallyamov_er@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Малинин Д.С.",
+					"email": "malinin_ds@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-26": [],
+	"2024-12-27": [
+		{
+			"object_type": "Документ",
+			"object_id": 100,
+			"object_name": "Консолидированный сквозной рейтинг ГТМ для СГ (ДИД) ",
+			"object_filename": "Консолидированный сквозной рейтинг ГТМ для СГ (ДИД/ЯГМ)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Новиков Ю.В.",
+					"email": "novikov_yv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Новиков Ю.В.",
+					"email": "novikov_yv@irkutskoil.ru"
+				},
+				{
+					"name": "Аюшинов С.П.",
+					"email": "ayushinov_sp@irkutskoil.ru"
+				},
+				{
+					"name": "Греков Г.В.",
+					"email": "grekov_gv@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 101,
+			"object_name": "Консолидированный сквозной рейтинг ГТМ для СГ (ДИД) ",
+			"object_filename": "Консолидированный сквозной рейтинг ГТМ для СГ (ДИД/ИГМ)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Греков Г.В.",
+					"email": "grekov_gv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Новиков Ю.В.",
+					"email": "novikov_yv@irkutskoil.ru"
+				},
+				{
+					"name": "Аюшинов С.П.",
+					"email": "ayushinov_sp@irkutskoil.ru"
+				},
+				{
+					"name": "Греков Г.В.",
+					"email": "grekov_gv@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 102,
+			"object_name": "Консолидированный сквозной рейтинг ГТМ для СГ (ДИД) ",
+			"object_filename": "Консолидированный сквозной рейтинг ГТМ для СГ (ДИД/СГМ)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Аюшинов С.П.",
+					"email": "ayushinov_sp@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Новиков Ю.В.",
+					"email": "novikov_yv@irkutskoil.ru"
+				},
+				{
+					"name": "Аюшинов С.П.",
+					"email": "ayushinov_sp@irkutskoil.ru"
+				},
+				{
+					"name": "Греков Г.В.",
+					"email": "grekov_gv@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-28": [
+		{
+			"object_type": "Документ",
+			"object_id": 110,
+			"object_name": "Баланс загрузки установок тек. мес. (ДПРГП)",
+			"object_filename": "Баланс загрузки установок (ДПРГП)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Гордеев О.А.",
+					"email": "gordeev_oa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 120,
+			"object_name": "Баланс загрузки установок на след. период (ДПКГ)",
+			"object_filename": "Баланс загрузки установок (ДПКГ)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Гордеев О.А.",
+					"email": "gordeev_oa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 121,
+			"object_name": "График добычи, график закачки, график сжигания на тек. мес. ПТД ДДУС",
+			"object_filename": "График добычи, график закачки, график сжигания на тек. мес. ПТД ДДУС",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Романов В.Ю.",
+					"email": "romanov_vu@irkutskoil.ru"
+				},
+				{
+					"name": "Боков И.С.",
+					"email": "bokov_is@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 130,
+			"object_name": "Проект сетевых график (ДДУС)",
+			"object_filename": "Проект сетевых график (ДДУС)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Романов В.Ю.",
+					"email": "romanov_vu@irkutskoil.ru"
+				},
+				{
+					"name": "Боков И.С.",
+					"email": "bokov_is@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 150,
+			"object_name": "Обеспеченность ПНГ  на след. период ДПРГП",
+			"object_filename": "Обеспеченность_ПНГ",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Хохряков В.К.",
+					"email": "hohryakov_vk@irkutskoil.ru"
+				},
+				{
+					"name": "Боков И.С.",
+					"email": "bokov_is@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-29": [
+		{
+			"object_type": "Документ",
+			"object_id": 160,
+			"object_name": "Сетевой (тех. режим газа на тек. мес.) ДПРГП ",
+			"object_filename": "СГ на следующий месяц Ya",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Загородских И.А.",
+					"email": "zagorodskikh_ia@irkutskoil.ru"
+				},
+				{
+					"name": "Эккерт А.Ю.",
+					"email": "ekkert_ay@irkutskoil.ru"
+				},
+				{
+					"name": "Хохряков В.К.",
+					"email": "hohryakov_vk@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 170,
+			"object_name": "Сетевой (тех. режим газа на тек. мес.) ДПРГП ",
+			"object_filename": "СГ на следующий месяц Ma",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Загородских И.А.",
+					"email": "zagorodskikh_ia@irkutskoil.ru"
+				},
+				{
+					"name": "Эккерт А.Ю.",
+					"email": "ekkert_ay@irkutskoil.ru"
+				},
+				{
+					"name": "Хохряков В.К.",
+					"email": "hohryakov_vk@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		}
+	],
+	"2024-12-30": [],
+	"2024-12-31": [
+		{
+			"object_type": "Документ",
+			"object_id": 180,
+			"object_name": "Объемы в части ПНГ, ДПРГП (мастер-файл)",
+			"object_filename": "Мастер-файл в части ПНГ (ДПРГП)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Хохряков В.К.",
+					"email": "hohryakov_vk@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 190,
+			"object_name": "Баланс загрузки установок на след. период (ДПРГП)",
+			"object_filename": "Баланс загрузки установок (ДПРГП)",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Яцков И.В.",
+					"email": "yackov_iv@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Овчинников А.В.",
+					"email": "ovchinnikov_av@irkutskoil.ru"
+				},
+				{
+					"name": "Гордеев О.А.",
+					"email": "gordeev_oa@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		},
+		{
+			"object_type": "Документ",
+			"object_id": 200,
+			"object_name": "Итоговые материалы по добыче и переработке УВС",
+			"object_filename": "Презентация по планированию объемов добычи УВС, закачки рабочего агента в пласт",
+			"object_status": 1,
+			"object_responsible_list": [
+				{
+					"name": "Романов В.Ю.",
+					"email": "romanov_vu@irkutskoil.ru"
+				},
+				{
+					"name": "Боков И.С.",
+					"email": "bokov_is@irkutskoil.ru"
+				}
+			],
+			"object_owner_list": [
+				{
+					"name": "Салихов Р.М.",
+					"email": "salihov_rm@irkutskoil.ru"
+				},
+				{
+					"name": "Паращенко М.К.",
+					"email": "paraschenko_mk@irkutskoil.ru"
+				},
+				{
+					"name": "Мельникова А.Э.",
+					"email": "melnikova_ae@irkutskoil.ru"
+				},
+				{
+					"name": "Жуков А.Г.",
+					"email": "jukov_ag@irkutskoil.ru"
+				},
+				{
+					"name": "Алешина Т.Д.",
+					"email": "aleshina_td@irkutskoil.ru"
+				}
+			]
+		}
+	]
+}

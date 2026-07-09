@@ -1,0 +1,95 @@
+// app global css in SCSS form
+@use 'base/colors';
+@use 'base/fonts';
+@use 'base/flex';
+@use 'base/fade';
+@use 'base/other';
+@use 'base/width';
+@use 'base/font';
+
+:root {
+  --main-logo-color: #fff;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: $primary;
+}
+
+.border {
+  border: 1px solid $stroke;
+}
+.border-r {
+  border-right: 1px solid $stroke;
+}
+.border-l {
+  border-left: 1px solid $stroke;
+}
+.border-t {
+  border-top: 1px solid $stroke;
+}
+.border-b {
+  border-bottom: 1px solid $stroke;
+}
+
+.relative {
+  position: relative;
+}
+
+.width-full {
+  width: 100%;
+}
+
+.content-scrolled-wrapper {
+  position: relative;
+  overflow: hidden;
+  .content-scrolled {
+    position: relative;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    z-index: 1;
+
+    overflow-y: auto;
+  }
+}
+
+.text-right {
+  text-align: right;
+}
+
+.text-weight-semibold {
+  font-weight: 600;
+}
+
+// класс используется для того чтобы сделать фиксированным заголовки таблицы (статичными при скроллинге)
+.sticky-thead {
+  .q-table__top,
+  .q-table__bottom,
+  thead tr:first-child th {
+    background-color: #ffffff;
+  }
+
+  thead tr th {
+    position: sticky;
+    z-index: 1;
+  }
+
+  thead tr:last-child th {
+    top: 48px;
+  }
+
+  thead tr:first-child th {
+    top: 0;
+  }
+
+  tbody {
+    scroll-margin-top: 48px;
+  }
+}
+
+.full-min-height {
+  min-height: 100%;
+}

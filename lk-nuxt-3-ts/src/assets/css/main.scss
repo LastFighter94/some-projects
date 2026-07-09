@@ -1,0 +1,258 @@
+@import "colors";
+
+/* Heading Now */
+@font-face {
+  font-family: 'HeadingNow';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('~/assets/fonts/HeadingNow-85Medium.woff') format('woff');
+}
+
+/* Cygre Black */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Cygre Black Italic */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-Black_Italic.ttf') format('truetype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Cygre Bold */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Cygre Bold Italic */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-Bold_Italic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Cygre Book */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-Book.ttf') format('truetype');
+  font-weight: 350;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Cygre Book Italic */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-Book_Italic.ttf') format('truetype');
+  font-weight: 350;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Cygre ExtraBold */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Cygre ExtraBold Italic */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-ExtraBold_Italic.ttf') format('truetype');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Cygre Light */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Cygre Light Italic */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-Light_Italic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Cygre Medium */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Cygre Medium Italic */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-Medium_Italic.ttf') format('truetype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Cygre Regular */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Cygre Regular Italic */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-Regular_Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Cygre SemiBold */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Cygre SemiBold Italic */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-SemiBold_Italic.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Cygre Thin */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Cygre Thin Italic */
+@font-face {
+  font-family: 'Cygre';
+  src: url('~/assets/fonts/Cygre-Thin_Italic.ttf') format('truetype');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  @each $key, $value in $colors {
+    --color-#{"" + $key}: #{hexToRGB($value)};
+  }
+
+  --scroll-width: 11px;
+}
+
+*,
+:after,
+:before {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  //background-color: color('bg-menu');
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+
+  font-family: 'Cygre', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  font-optical-sizing: auto;
+  font-style: normal;
+
+  &.lock-scroll {
+    overflow: hidden;
+    position: fixed;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    top: 0;
+  }
+}
+
+.scrollbar {
+  scrollbar-color: #C6FF47 transparent;
+  overflow-y: scroll;
+
+  &::-webkit-scrollbar {
+    width: 3px;
+    height: 5px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: #C6FF47;
+    border-radius: 3px;
+  }
+}
+
+/* Для бесшовности: убрать выделение при фокусе (по желанию) */
+input[type='number']::-webkit-input-placeholder {
+  color: transparent;
+}
+input[type='number']::-moz-placeholder {
+  color: transparent;
+}
+input[type='number']:-ms-input-placeholder {
+  color: transparent;
+}
+input[type='number']::placeholder {
+  color: transparent;
+}
+
+// для того чтобы убрать default стрелочки для input type number
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+* {
+  scrollbar-color: color('bg-primary-default') color('white');
+  scrollbar-width: thin;
+}
+

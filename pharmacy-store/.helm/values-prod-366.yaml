@@ -1,0 +1,86 @@
+nuxt:
+  image:
+    repository: gitlab.366.ru:5050/366/pharmacy-store
+    tag: 366.0.0.21661-366-nuxt
+    pullPolicy: IfNotPresent
+  resources:
+    limits:
+      # cpu: 800m
+      memory: 1000Mi
+    requests:
+      cpu: 500m
+      memory: 512Mi
+
+nginx:
+  image:
+    repository: gitlab.366.ru:5050/366/pharmacy-store
+    tag: 366.0.0.21661-366-nginx
+    pullPolicy: IfNotPresent
+  resources:
+    limits:
+      cpu: 300m
+      memory: 256Mi
+    requests:
+      cpu: 200m
+      memory: 128Mi
+
+ingress:
+  enabled: true
+  className: "nginx"
+  annotations:
+    nginx.ingress.kubernetes.io/proxy-body-size: "128m"
+    nginx.ingress.kubernetes.io/proxy-read-timeout: "3600"
+    nginx.ingress.kubernetes.io/proxy-send-timeout: "3600"
+    nginx.org/client-max-body-size: "128m"
+    nginx.ingress.kubernetes.io/proxy-buffering: "off"
+  hosts:
+    - host: new.366.ru
+      paths:
+        - path: /
+          pathType: Prefix
+    - host: 366.ru
+      paths:
+        - path: /
+          pathType: Prefix
+    - host: flex-prod-web-366.366.ru
+      paths:
+        - path: /
+          pathType: Prefix
+
+  tls: []
+  # - secretName: wildcart-cert
+  #   hosts:
+  #     - flex-prod-web-366.366.ru
+
+Env:
+  REDIS_HOST: redis-cluster-front-redis-ha-haproxy.redis-cluster-front
+  REDIS_PORT: 6379
+  REGISTRY_PATH: frontend
+  NUXT_THEME: "366"
+  VITE_THEME: "366"
+  NUXT_API_INTERNAL_URL: "http://client-gateway.front:8080"
+  NUXT_RELEASE: ""
+
+NginxEnv:
+  NUXT_PORT: 3000
+  POSTFIX: localhost
+  NUXT_API_INTERNAL_URL: "http://client-gateway.front:8080"
+
+prefix: "366"
+
+nodeSelector:
+  app: service-pool
+
+tolerations:
+- key: "app"
+  operator: "Equal"
+  value: "service-pool"
+  effect: "NoSchedule"
+
+deployments:
+  app:
+    autoscaling:
+      enabled: true
+      targetCPUUtilizationPercentage: 65
+      minReplicas: 7
+      maxReplicas: 15

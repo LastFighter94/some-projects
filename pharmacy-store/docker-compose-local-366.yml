@@ -1,0 +1,50 @@
+services:
+  nuxt-366:
+    environment:
+      - NUXT_IS_TINKOFF_AUTH=${NUXT_IS_TINKOFF_AUTH}
+      - NUXT_API_INTERNAL_URL=${NUXT_API_INTERNAL_URL}
+      - NUXT_THEME=${NUXT_THEME}
+      - NUXT_RELEASE=${NUXT_RELEASE}
+      - NUXT_APPLICATION=${NUXT_APPLICATION}
+      - VITE_THEME=${VITE_THEME}
+      - REDIS_HOST=${REDIS_HOST}
+      - REDIS_PORT=${REDIS_PORT}
+      - REDIS_CLUSTER_LIST=${REDIS_CLUSTER_LIST}
+      - OPENSEARCH_CONFIG=${OPENSEARCH_CONFIG}
+      - PORT=${NUXT_PORT}
+    image: ${IMAGE_PREFIX}-nuxt
+    container_name: ${DOCKER_CONTAINER_NAME}-${NUXT_THEME}-nuxt
+    build:
+      dockerfile: ./.cicd/nuxt/Dockerfile
+    expose:
+      - '${NUXT_PORT}'
+    networks:
+      - local-network
+    extra_hosts:
+      - "flex-stage-client-gateway.366.ru:10.12.0.56"
+  nginx-366:
+    environment:
+      - NUXT_THEME=${NUXT_THEME}
+      - NUXT_API_INTERNAL_URL=${NUXT_API_INTERNAL_URL}
+      - NUXT_PORT=${NUXT_PORT}
+      - POSTFIX=${POSTFIX}
+    image: ${IMAGE_PREFIX}-nginx
+    container_name: ${DOCKER_CONTAINER_NAME}-${NUXT_THEME}-nginx
+    build:
+      dockerfile: ./.cicd/nginx/Dockerfile
+    expose:
+      - '${EXTERNAL_PORT}'
+    depends_on:
+      - nuxt-366
+    ports:
+      - '${EXTERNAL_PORT}:80'
+    networks:
+      - local-network
+    extra_hosts:
+      - "flex-stage-client-gateway.366.ru:10.12.0.56"
+
+networks:
+  local-network:
+    driver: bridge
+    name: custom_network
+    external: true

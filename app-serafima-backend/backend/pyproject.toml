@@ -1,0 +1,66 @@
+[tool.poetry]
+name = "app-serafima"
+version = "0.1.0"
+description = ""
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+package-mode = false
+
+
+[tool.poetry.dependencies]
+python = "~3.12"
+sqlalchemy = "~2.0"
+fastapi = "0.115"
+pydantic-settings = "^2.3.1"
+asyncpg = "^0.29.0"
+alembic = "~1.13"
+psycopg2-binary = "~2.9"
+apscheduler = "4.0.0a5"
+alembic-postgresql-enum = "~1.2"
+pandas = "~2.2"
+openpyxl = "~3.1"
+aiofiles = "24.1.0"
+loguru = "0.7.2"
+webdriver-manager = "^4.0.1"
+transitions = "0.9.1"
+bs4 = "^0.0.2"
+requests = "^2.32.3"
+pulsar-client = "3.5.0"
+fastapi-cache2 = "^0.2.2"
+pyjwt = { extras = ["crypto"], version = "^2.9.0" }
+aiomcache = "^0.8.2"
+python-dateutil = "2.9.0.post0"
+python-multipart = "0.0.12"
+httpx = "0.27.2"
+cachetools = "5.5.0"
+schedule = "^1.2.2"
+pyyaml = "^6.0.2"
+webdavclient3 = "^3.14.6"
+pillow = "^11.1.0"
+transliterate = "^1.10.2"
+ratelimit = "^2.2.1"
+
+
+[tool.poetry.group.dev.dependencies]
+pre-commit = "~3.6"
+pytest-asyncio = "0.23.7"
+pytest = "8.2.2"
+factory-boy = "3.3.0"
+pytest-mock = "3.14.0"
+faker = "26.1.0"
+pytest-cov = "^6.0.0"
+freezegun = "1.5.1"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+asyncio_mode = "auto"
+markers = [
+    "truncate: run tests with truncating tables",
+    "truncate_mdm: run tests with truncating mdm tables",
+]

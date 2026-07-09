@@ -1,0 +1,67 @@
+:root {
+  @each $key, $value in $colors {
+    --color-#{"" + $key}: #{hexToRGB($value)};
+  }
+
+  --scroll-width: 11px;
+}
+
+*,
+:after,
+:before {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+
+  &.lock-scroll {
+    overflow: hidden;
+    position: fixed;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    top: 0;
+  }
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  padding: 0;
+  min-height: 100vh;
+  margin: auto;
+
+  @include tablet {
+    padding: 0 20px;
+  }
+}
+
+.link {
+  color: color(primary);
+  text-decoration: none;
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: color(secondary);
+  }
+}
+
+
+// jivochat default buttons
+#jvLabelWrap {
+  display: none !important;
+}
+
+.jv-mobile-or-tablet {
+  [class^="button__"] {
+    display: none !important;
+  }
+}

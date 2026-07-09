@@ -1,0 +1,131 @@
+// app global css in SCSS form
+
+.page-padding {
+  padding: 16px 20px;
+}
+
+.btn-close-position {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+
+.text-h7 {
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 1.5rem;
+  letter-spacing: 0.01em;
+}
+
+.no-underline {
+  text-decoration: none;
+}
+
+.btn {
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+
+  &:hover {
+    &::before {
+      content: '';
+      position: absolute;
+      top: -4px;
+      left: -4px;
+      right: -4px;
+      bottom: -4px;
+
+      border-radius: 6px;
+      background-color: rgba($tertiary, 0.1);
+      z-index: -1;
+    }
+  }
+}
+
+.app-table {
+  tbody tr:nth-child(odd) {
+    background-color: #eaeef1;
+  }
+  thead tr th {
+    font-size: 13px;
+    font-weight: 600;
+    color: $primary;
+  }
+  tbody td {
+    word-wrap: break-word;
+  }
+}
+
+.app-table-header {
+  thead tr th {
+    height: 40px;
+  }
+}
+
+// фильтра
+
+.filter-btn {
+  padding: 10px 16px;
+  border: 1px solid $stroke;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  height: 40px;
+  gap: 4px;
+}
+
+.filters-count {
+  background-color: $negative;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  color: $white;
+}
+
+.filter-panel {
+  height: 100%;
+  min-width: 316px;
+  max-width: 316px;
+  background-color: $white;
+  display: flex;
+  flex-direction: column;
+
+  &__content {
+    padding: 24px 16px;
+    height: 100%;
+    overflow: auto;
+    width: 316px;
+    word-wrap: break-word;
+  }
+
+  &__filter-name {
+    font-size: 14px;
+    font-weight: 500;
+  }
+}
+
+.rotate-180-deg {
+  transform: rotate(180deg);
+  transition: all 0.3s ease-in;
+}
+
+.q-form[disabled] {
+  &::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.height-widget {
+  height: 400px;
+}
+
+.break-word {
+  word-break: break-word;
+}

@@ -1,0 +1,18 @@
+version: "3.8"
+services:
+  web:
+    environment:
+      - FLXMD_INTERNAL_API_URL=${INTERNAL_API_URL}
+      - FLXMD_EXTERNAL_API_URL=${EXTERNAL_API_URL}
+    image: ${IMAGE_NAME}
+    container_name: ${CONTAINER_NAME}
+    ports:
+      - "${EXTERNAL_PORT}:${INTERNAL_PORT}"
+    networks:
+      - local-network
+
+networks:
+  local-network:
+    driver: bridge
+    name: custom_network
+    external: true

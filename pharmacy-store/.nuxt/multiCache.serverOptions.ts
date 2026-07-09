@@ -1,0 +1,1 @@
+export { default } from '/Users/yurykishko/Desktop/PROGRAMMING_WORK_PROJECTS/flexmind-tech/pharmacy-store/src/app/multiCache.serverOptions'

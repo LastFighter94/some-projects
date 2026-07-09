@@ -1,0 +1,48 @@
+$colors: (
+  white: #ffffff,
+  black: #000000,
+  primary-black: #2B2C40,
+  gray-30: #EAEEF4,
+  secondary-gray-1: #F5F5F9,
+  secondary-gray-2: #E0E2E7,
+  secondary-gray-3: #9CA1AD,
+  secondary-gray-4: #6F727A,
+  secondary-gray-5: #D5D5D9,
+  secondary-gray-6: #DEDEDE,
+  disabled: #EEF7FF,
+  disabled-red: #ff9d8e,
+
+  primary-blue: #3D6FED,
+  secondary-blue-1: #D8E2FB,
+
+  secondary-red: #FF3E1D,
+  secondary-red-1: #FFECE9,
+  secondary-red-2: #FFD8D2,
+
+  secondary-green: #249F5D,
+  secondary-green-1: #D8FCE7,
+  secondary-green-2: #D3ECDF,
+
+  tertiary-green: #DCFBEA,
+  tertiary-red: #FFDBDB,
+  tertiary-hover: #3F43FD,
+  tertiary-pressed: #2147A8,
+  tertiary-hover-destroy: #FF2C09,
+  tertiary-pressed-destroy: #CE0000,
+
+  accent-yellow: #FFB545,
+  secondary-yellow-1: #FFF6E8,
+  secondary-yellow-2: #FFF0DA,
+
+  accent-purple: #6918B9,
+  secondary-purple-1: #F0E8F8,
+  secondary-purple-2: #E1D1F1,
+);
+
+@function hexToRGB($hex) {
+  @return red($hex), green($hex), blue($hex);
+}
+
+@function color($color-name, $alpha: 1) {
+  @return rgba(var(--color-#{unquote($color-name)}), $alpha);
+}

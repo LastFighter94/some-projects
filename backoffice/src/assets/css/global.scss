@@ -1,0 +1,91 @@
+@font-face {
+  font-family: "ManropeFlexMind";
+  src: url("/fonts/Manrope-ExtraLight.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 200;
+}
+
+@font-face {
+  font-family: "ManropeFlexMind";
+  src: url("/fonts/Manrope-Light.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: "ManropeFlexMind";
+  src: url("/fonts/Manrope-Regular.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "ManropeFlexMind";
+  src: url("/fonts/Manrope-Medium.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "ManropeFlexMind";
+  src: url("/fonts/Manrope-SemiBold.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "ManropeFlexMind";
+  src: url("/fonts/Manrope-Bold.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "ManropeFlexMind";
+  src: url("/fonts/Manrope-ExtraBold.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 800;
+}
+
+:root {
+  @each $key, $value in $colors {
+    --color-#{""+$key} : #{hexToRGB($value)};
+  }
+
+  --scroll-width: 11px;
+}
+
+body {
+  font-family: 'ManropeFlexMind', -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Ubuntu, Helvetica Neue, sans-serif;
+  color: color('primary-black');
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 22px;
+  padding: 0;
+  margin: 0;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+
+  // блокируем скролл
+  &.lock-scroll {
+    overflow: hidden;
+    position: fixed;
+    right: 0;
+    left: 0;
+    bottom: 0;
+
+    @media (min-width: 1192px) {
+      position: relative;
+    }
+  }
+}

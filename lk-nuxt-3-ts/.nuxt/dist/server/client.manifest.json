@@ -1,0 +1,18 @@
+{
+  "@vite/client": {
+    "prefetch": true,
+    "isEntry": true,
+    "file": "@vite/client",
+    "css": [],
+    "module": true,
+    "resourceType": "script"
+  },
+  "/Users/yurykishko/Desktop/PROGRAMMING_WORK_PROJECTS/мой-девайс/lk-nuxt-3-ts/node_modules/nuxt/dist/app/entry.js": {
+    "resourceType": "script",
+    "module": true,
+    "prefetch": true,
+    "preload": true,
+    "isEntry": true,
+    "file": "/Users/yurykishko/Desktop/PROGRAMMING_WORK_PROJECTS/мой-девайс/lk-nuxt-3-ts/node_modules/nuxt/dist/app/entry.js"
+  }
+}

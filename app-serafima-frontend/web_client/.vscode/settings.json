@@ -1,0 +1,36 @@
+{
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": true,
+  "editor.defaultFormatter": "dbaeumer.vscode-eslint",
+  "editor.insertSpaces": true,
+  "editor.tabSize": 2,
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": ["source.fixAll.eslint"],
+  "eslint.validate": ["javascript", "javascriptreact", "typescript", "vue"],
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "[vue]": {
+    // "editor.defaultFormatter": "Vue.volar"
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "prettier.singleQuote": true,
+  "files.eol": "\n",
+  "cSpell.words": [
+    "CAPEX",
+    "clonedeep",
+    "Ebitda",
+    "Gant",
+    "Gantt",
+    "Geolog",
+    "kanban",
+    "mirninsky",
+    "opeks",
+    "OPEX",
+    "responsibles",
+    "Serafima",
+    "timeunit",
+    "Сonfluence"
+  ],
+  "[json]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  }
+}

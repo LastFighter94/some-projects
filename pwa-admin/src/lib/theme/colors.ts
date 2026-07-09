@@ -1,0 +1,7 @@
+export const COLORS = {
+  CHART_1: "#0092ff",
+  CHART_1_GRADIENT: "#025FA4",
+  CHART_2: "#7300ff",
+  CHART_2_GRADIENT: "#3600A3",
+  CHART_GRADIENT_DARK: "#161824",
+} as const;

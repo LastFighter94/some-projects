@@ -1,0 +1,13 @@
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 250ms;
+}
+.fade-enter,
+.fade-leave-to {
+  opacity: 0;
+}
+.fade-box {
+  padding: 20px;
+  background: lightblue;
+  border: 1px solid #ccc;
+}

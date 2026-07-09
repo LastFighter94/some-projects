@@ -1,0 +1,20 @@
+<template>
+  <!-- eslint-disable max-len -->
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="14"
+    height="8"
+    viewBox="0 0 14 8"
+    fill="none"
+  >
+    <path
+      d="M0.700195 0.699997L6.7002 6.7L12.7002 0.699997"
+      stroke="#1F1F1F"
+      stroke-width="1.4"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </svg>
+  <!-- eslint-enable max-len -->
+</template>
+<script setup lang="ts"></script>

@@ -1,0 +1,203 @@
+permissions:
+- codename: kanban_read
+  name: Доступ к Канбану
+- codename: dashboard_read
+  name: Доступ к Дашбоарду
+- codename: realization_graph_read
+  name: Доступ Графику реализации проекта
+- codename: invest_graph_read
+  name: Доступ к Графику инвестанализа
+- codename: calendar_read
+  name: Доступ к Календарю
+- codename: users_read
+  name: Доступ к Справочнику пользователей
+- codename: task_management_read
+  name: Доступ к Управлению задачами
+- codename: memo_read
+  name: Доступ к Записям встреч (Мемо)
+- codename: settings_read
+  name: Доступ к Настройкам
+- codename: all_gate_read
+  name: Просмотр всех этапов (гейтов)
+- codename: custom_gate_read
+  name: Настраиваемый просмотр этапов (гейтов)
+- codename: all_card_read
+  name: Просмотр всех карточек (кустовых площадок)
+- codename: custom_card_read
+  name: Настраиваемый просмотр карточек (кустовых площадок)
+- codename: all_section_read
+  name: Просмотр всех разделов
+- codename: card_read
+  name: Открытие карточки
+- codename: message_write
+  name: Отправка сообщения
+- codename: assignment_write
+  name: Отправка поручения
+- codename: gant_process_read
+  name: Просмотр прогресса по ганту
+- codename: all_message_read
+  name: Просмотр списка сообщений
+- codename: all_assignment_read
+  name: Просмотр всех поручений
+- codename: story_read
+  name: Просмотр истории
+- codename: close_gate
+  name: Закрытие гейта
+- codename: card_move
+  name: Перетаскивание карточки (переход на другой гейт)
+- codename: all_mini_gant_read
+  name: Просмотр всех мини-гантов
+- codename: mini_gant_read
+  name: Просмотр текущих мини-гантов без возможности просмотра истории
+- codename: custom_gant_read
+  name: Настраиваемый просмотр мини-гантов
+- codename: date_filter
+  name: Настройка отображения по дате (история)
+- codename: everyone_message_write
+  name: Отправка сообщений всем
+- codename: specific_user_message_write
+  name: Отправка сообщений определенному получателю
+- codename: user_message
+  name: Просмотр сообщений своих и ответов на них
+- codename: assignment_read
+  name: Просмотр поручений
+- codename: kanban_milestone_read
+  name: Отображение контрольных вех
+- codename: kanban_key_milestone_read
+  name: Отображение ключевых вех
+- codename: kanban_plan_finish_read
+  name: Отображение планового окончания
+- codename: chief_panel_read
+  name: Доступ к панели "Панель руководителя"
+- codename: main_view_read
+  name: Доступ к панели "Главный вид"
+- codename: custom_main_view_read
+  name: Настраиваемый доступ к виджетам (Главный вид)
+- codename: news_sort
+  name: Возможность сортировки новостей (Главный вид)
+- codename: mine_graph_read
+  name: Отображение графика добычи (Главный вид)
+- codename: capex_graph_read
+  name: График CAPEX (Главный вид)
+- codename: tech_map_view
+  name: Просмотр технологической карты проекта (Главный вид)
+- codename: passport_read
+  name: Доступ к панели "Паспорт УН"
+- codename: passport_all_widget_read
+  name: Просмотр всех виджетов (Паспорт УН)
+- codename: passport_custom_widget_read
+  name: Настраиваемый доступ к виджетам (Паспорт УН)
+- codename: capex_read
+  name: Доступ к панели "CAPEX"
+- codename: opex_read
+  name: Доступ к панели "OPEX"
+- codename: 3_month_gtm_read
+  name: Доступ к панели "3-х Месячный ГТМ"
+- codename: links_read
+  name: Доступ к панели "Ссылки"
+- codename: all_links_read
+  name: Просмотр всех ссылок (Ссылки)
+- codename: custom_links_read
+  name: Настраиваемый доступ к ссылкам (Ссылки)
+- codename: realization_all_gant_read
+  name: Просмотр всех гантов (График реализации проекта)
+- codename: realization_current_gant_without_story_read
+  name: Просмотр текущих гантов без возможности просмотра истории (График реализации проекта)
+- codename: realization_custom_mini_gant_read
+  name: Настраиваемый просмотр мини-гантов (График реализации проекта)
+- codename: realization_date_filter
+  name: Настройка отображения по дате (история) (График инвестанализа)
+- codename: realization_plan_finish_read
+  name: Отображение планового окончания (График реализации проекта)
+- codename: invest_all_gant_read
+  name: Просмотр всех гантов (График инвестанализа)
+- codename: invest_current_gant_without_store_read
+  name: Просмотр текущих гантов без возможности просмотра истории (График инвестанализа)
+- codename: invest_custom_mini_gant_read
+  name: Настраиваемый просмотр мини-гантов (График инвестанализа)
+- codename: invest_date_filter
+  name: Настройка отображения по дате (история) (График инвестанализа)
+- codename: milestone_read
+  name: Отображение контрольных вех
+- codename: key_milestone_read
+  name: Отображение ключевых вех
+- codename: invest_plan_finish
+  name: Отображение планового окончания (График инвестанализа)
+- codename: dismiss_cause_read
+  name: Просмотр причин отклонения
+- codename: upload_data_read
+  name: Отображение загрузки данных
+- codename: download_form
+  name: Выгрузка форм
+- codename: record_read
+  name: Просмотр записей
+- codename: confluence_follow
+  name: Переход в Confluence
+- codename: reason_cause_write
+  name: Отправка категории причины отклонений
+- codename: runner_notify
+  name: Оповещение через "Гонец"
+- codename: all_task_read
+  name: Просмотр всех задач
+- codename: dev_perm
+  name: DEV
+- codename: handler_delete
+  name: Проблемные вопросы - удаление
+- codename: handler_update
+  name: Проблемные вопросы - редактирование
+- codename: handler_create
+  name: Проблемные вопросы - создание
+- codename: handler_read
+  name: Проблемные вопросы - чтение
+- codename: calendar_file_download
+  name: Скачивание файлов (Календарь)
+- codename: directions_read
+  name: Справочник Направления - чтение
+- codename: directions_edit
+  name: Справочник Направления - редактирование
+- codename: directions_create
+  name: Справочник Направления - создание
+- codename: directions_delete
+  name: Справочник Направления - удаление
+- codename: mining_inform_data_read
+  name: Справочник mining_inform_data - чтение
+- codename: mining_inform_data_edit
+  name: Справочник mining_inform_data - редактирование
+- codename: mining_inform_data_create
+  name: Справочник mining_inform_data - создание
+- codename: mining_inform_data_delete
+  name: Справочник mining_inform_data - удаление
+- codename: mining_inform_group_read
+  name: Справочник mining_inform_group - чтение
+- codename: mining_inform_group_edit
+  name: Справочник mining_inform_group - редактирование
+- codename: mining_inform_group_create
+  name: Справочник mining_inform_group - создание
+- codename: mining_inform_group_delete
+  name: Справочник mining_inform_group - удаление
+- codename: calendar_assignments_read
+  name: Просмотр поручений (Календарь)
+- codename: all_chief_widget_read
+  name: Просмотр всех виджетов (Панель руководителя)
+- codename: gpun_file_load
+  name: Загрузка паспорта УН
+- codename: opkv_info_read
+  name: Чтение данных OPKV
+- codename: opkv_info_load
+  name: Загрузка данных OPKV
+- codename: decide_map_read
+  name: Доступ к Карте принятия решений
+- codename: osm_data_read
+  name: Доступ к информации OSM
+- codename: osm_data_load
+  name: Доступ к загрузке файла OSM
+- codename: fa_file_upload
+  name: Загрузка файла factor_analysis
+- codename: gas_division_read
+  name: Газовый дивизион
+- codename: gas_division_advanced_read
+  name: Газовый дивизион. Подробнее
+- codename: grr_form_conduction
+  name: Ведение формы ГРР
+- codename: decision_map_read
+  name: Чтение карты принятия решений

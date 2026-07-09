@@ -1,0 +1,18 @@
+// transitions
+
+@mixin opacity-transition($time) {
+  &-fade-enter-active,
+  &-fade-leave-active {
+    transition: opacity $time ease;
+  }
+
+  /* Starting state for enter transition */
+  &-fade-enter-from {
+    opacity: 0;
+  }
+
+  /* Ending state for leave transition */
+  &-fade-leave-to {
+    opacity: 0;
+  }
+}

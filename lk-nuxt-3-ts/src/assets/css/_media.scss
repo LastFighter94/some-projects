@@ -1,0 +1,46 @@
+$tablet: 784px;
+$desktop: 1440px;
+//$over-desktop: 1920px;
+$over-desktop: 1820px; // для того чтобы можно было протестировать локально
+
+//
+
+$betweenDesktopAndTablet: 1000px;
+
+@mixin tablet {
+  @media (min-width: #{$tablet}) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: #{$desktop}) {
+    @content;
+  }
+}
+
+@mixin over-desktop {
+  @media (min-width: #{$over-desktop}) {
+    @content;
+  }
+}
+
+//
+
+@mixin betweenDesktopAndTablet {
+  @media (min-width: #{$betweenDesktopAndTablet}) {
+    @content;
+  }
+}
+
+// добавляет элементу эффект наведения, если на данном устройстве
+// имеется возможность ховера (например,эффект наведения на кнопку)
+// на устройствах без возможности hover ничего не добавится.
+@mixin hover {
+  @media (min-width: 1025px) and (orientation: landscape) {
+    &:hover {
+      cursor: pointer;
+      @content;
+    }
+  }
+}

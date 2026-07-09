@@ -1,0 +1,47 @@
+// Quasar SCSS (& Sass) Variables
+// --------------------------------------------------
+// To customize the look and feel of this app, you can override
+// the Sass/SCSS variables found in Quasar's source Sass/SCSS files.
+
+// Check documentation for full list of Quasar variables
+
+// Your own variables (that are declared here) and Quasar's own
+// ones will be available out of the box in your .vue/.scss/.sass files
+
+// It's highly recommended to change the default colors
+// to match your app's branding.
+// Tip: Use the "Theme Builder" on Quasar's documentation website.
+
+$primary: #151b21;
+
+$secondary: #4e6375;
+$accent: #209372;
+
+$dark: #1d1d1d;
+$dark-page: #121212;
+
+$positive: #21ba45;
+$negative: #ef615a;
+$info: #31ccec;
+$warning: #f2c037;
+
+// Project
+$navbar: #2e3945;
+$attention: #ef615a;
+$tertiary: #6c869e;
+
+$border-transparent: #0000001f;
+$border: #f8f9fa;
+$stroke: #eaeef1;
+$white: #fff;
+
+$ternary: #F6F6FA;
+
+$bg: #fff;
+
+$gate-max-width: 400px;
+$gate-min-width: 260px;
+
+$gantt-plan: #5fb9cf;
+$gantt-fact: #209372;
+$gantt-predict: #6c869e;

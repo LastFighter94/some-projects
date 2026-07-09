@@ -1,0 +1,59 @@
+@use "sass:map";
+
+$base_font_size: 16;
+
+$font-sizes: (
+        h1: (desktop: 40, mobile: 28, weight: 700, lh: 120%),
+        h2: (desktop: 36, mobile: 24, weight: 700, lh: 130%),
+        h3: (desktop: 24, mobile: 22, weight: 700, lh: 130%),
+        h4: (desktop: 20, mobile: 18, weight: 600, lh: 130%),
+        h5: (desktop: 18, mobile: 16, weight: 600, lh: 130%),
+        h5Med: (desktop: 18, mobile: 16, weight: 500, lh: 140%),
+        h5SemiBold: (desktop: 18, mobile: 16, weight: 500, lh: 140%),
+        body: (desktop: 16, mobile: 14, weight: 400, lh: 140%),
+        bodySemiBold: (desktop: 16, mobile: 14, weight: 600, lh: 140%),
+        bodyMed: (desktop: 16, mobile: 14, weight: 500, lh: 140%),
+        captureMed: (desktop: 14, mobile: 12, weight: 500, lh: 130%)
+);
+
+
+@mixin font($key) {
+  $token: map.get($font-sizes, $key);
+  $desktop-size: map.get($token, desktop);
+  $mobile-size: map.get($token, mobile);
+  $weight: map.get($token, weight);
+  $lh: map.get($token, lh);
+
+  font-weight: $weight;
+  line-height: $lh;
+
+  // Mobile
+  font-size: toRem($mobile-size);
+
+  // Desktop
+  @media (min-width: 768px) {
+    font-size: toRem($desktop-size);
+  }
+}
+
+@mixin fontMobileToDesktop($mobileKey, $desktopKey) {
+  $desktopToken: map.get($font-sizes, $desktopKey);
+  $mobileToken: map.get($font-sizes, $mobileKey);
+
+  font-weight: map.get($mobileToken, weight);
+  line-height: map.get($mobileToken, lh);
+
+  // Mobile
+  font-size: toRem(map.get($mobileToken, mobile));
+
+  // Desktop
+  @media (min-width: 768px) {
+    font-size: toRem(map.get($desktopToken, desktop));
+    font-weight: map.get($desktopToken, weight);
+    line-height: map.get($desktopToken, lh);
+  }
+}
+
+@function toRem($size) {
+  @return calc($size / $base_font_size) + rem;
+}

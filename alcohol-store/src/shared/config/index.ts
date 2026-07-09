@@ -1,0 +1,16 @@
+export const KEY_OF_ACCESS_TOKEN = 'accessToken';
+export const KEY_OF_SAVED_FAVORITE_STORE = 'favoriteStore';
+export const KEY_OF_SAVED_FAVORITE_STORES = 'favoriteStores';
+export const KEY_OF_ASM_ACCESS_TOKEN = 'asmAccessToken';
+export const KEY_OF_ADMIN_ACCESS_TOKEN = 'adminAccessToken';
+export const KEY_OF_SAVED_FAVORITE_PRODUCTS = 'favoriteItems';
+export const AUTH_MODAL_SOURCE_PATH = 'authModalSourcePath';
+export const KEY_OF_REFRESH_TOKEN = 'refreshToken';
+export const KEY_OF_SAVED_ADDRESSES = 'savedAddresses';
+export const ONE_CLICK_DATA = 'oneClickData';
+export const KEY_OF_SAVED_GET_METHOD = 'selectedGetMethod';
+export const KEY_OF_NEED_FOR_HINT = 'needForHint';
+export const MAX_NUM_ARTICLES_IN_SLIDER = 18;
+export const NUM_PRODUCTS_PER_PAGE = 10;
+export const MAX_NUM_ARTICLES_PER_PAGE = 20;
+export const DEFAULT_MAX_NUM_ITEMS_PER_PAGE = 20;

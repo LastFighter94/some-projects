@@ -1,0 +1,105 @@
+@for $i from 1 through 10 {
+  .custom-swiper-button-prev-test-#{$i},
+  .custom-swiper-button-next-test-#{$i} {
+    height: 50px;
+  }
+
+  .custom-swiper-absolute-prev {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    z-index: 30;
+  }
+
+  .custom-swiper-absolute-next {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    z-index: 30;
+  }
+
+  .hide-when-mobile {
+    display: none !important;
+    @include small-desktop {
+      display: block !important;
+    }
+  }
+
+  .swiper-pagination-#{$i} {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 0;
+  }
+
+  .swiper-pagination-bullet {
+    width: 6px;
+    height: 6px;
+    opacity: 0.4;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin: 0 6px;
+    // если нужны отличия, можно адаптировать
+  }
+
+  .swiper-pagination-bullet-active {
+    opacity: 1;
+    width: 28px;
+    height: 6px;
+    border-radius: 18px;
+    background-color: color(amethyst-purple);
+  }
+
+  .swiper-pagination--default-#{$i} {
+    .swiper-pagination-bullet {
+      background: color(lite-violet);
+
+      @include hover {
+        background-color: color(bluebell);
+      }
+    }
+
+    .swiper-pagination-bullet-active {
+      width: 28px;
+      background-color: color(amethyst-purple);
+    }
+  }
+
+  .swiper-pagination--secondary-#{$i} {
+    .swiper-pagination-bullet {
+      background-color: color(white);
+      opacity: 1;
+
+      @include hover {
+        background-color: color(bluebell);
+      }
+    }
+
+    .swiper-pagination-bullet-active-#{$i} {
+      width: 32px;
+      background-color: color(amethyst-purple);
+    }
+  }
+
+  .swiper-pagination--primary-#{$i} {
+    .swiper-pagination-bullet {
+      background-color: color(lite-violet);
+      opacity: 1;
+
+      @include hover {
+        background-color: color(bluebell);
+      }
+    }
+
+    .swiper-pagination-bullet-active {
+      width: 32px;
+      background-color: color(soft-amethyst);
+    }
+  }
+
+  .custom-swiper-button-prev-#{$i},
+  .custom-swiper-button-next-#{$i} {
+    height: 50px;
+  }
+}

@@ -1,0 +1,1 @@
+export { default } from "file:///Users/yurykishko/Desktop/PROGRAMMING_WORK_PROJECTS/flexmind-tech/pharmacy-store/node_modules/@nuxt/vite-builder/dist/runtime/client.manifest.mjs"

@@ -1,0 +1,138 @@
+image: docker:20.10.17
+
+default:
+  tags: [ grunner ]
+
+variables:
+  FF_USE_FASTZIP: "true" # https://docs.gitlab.com/16.0/ee/ci/runners/configure_runners.html#configure-fastzip-to-improve-performance
+  DOCKER_HOST: tcp://thedockerhost:2375
+  DOCKER_DRIVER: overlay2
+  DOCKER_TLS_CERTDIR: ""
+  DEV_GITLAB: "gitlab.flex-infra.ru"
+  DEFAULT_PORT: 3000
+  DEFAULT_EXTERNAL_PORT: 6060
+
+stages:
+  - pre-check
+  - check
+  - build
+  - deploy-dev
+  - deploy-stage
+
+.rules_stage_tag:
+  rules:
+    - if: '$CI_COMMIT_TAG =~ /^stage_\d+\.\d+\.\d+$/'
+
+.rules_dev_stand:
+  rules:
+    - if: $CI_SERVER_HOST == $DEV_GITLAB && $CI_COMMIT_TAG == null && ($CI_COMMIT_BRANCH == "main" || $CI_COMMIT_BRANCH == "dev" || $CI_COMMIT_BRANCH =~ /^feature\/.+$/)
+
+.node-image:
+  image: harbor.flex-infra.ru/devops/kaniko-node:24.11.0
+
+.npm-cache:
+  cache:
+    key:
+      files:
+        - package.json
+        - package-lock.json
+    policy: pull
+    paths:
+      - node_modules
+
+
+build-npm-cache:
+  stage: pre-check
+  extends: [ .node-image, .npm-cache ]
+  rules:
+    - if: $CI_SERVER_HOST == $DEV_GITLAB && ($CI_COMMIT_BRANCH == "main" || $CI_COMMIT_BRANCH == "dev" || $CI_COMMIT_BRANCH =~ /^feature\/.+$/) || $CI_COMMIT_TAG =~ /^stage_\d+\.\d+\.\d+$/
+      changes:
+        - package.json
+        - package-lock.json
+  cache:
+    policy: push
+  script:
+    - sed -i "s#https://gitlab.flex-infra.ru#https://gitlab-ci-token:${CI_JOB_TOKEN}@gitlab.flex-infra.ru#g" package.json
+    - cat package.json
+    - npm install
+
+lint:eslint:
+  stage: check
+  extends: [ .node-image, .npm-cache ]
+  script:
+    - npm run lint
+
+lint:ts:
+  stage: check
+  extends: [ .node-image, .npm-cache ]
+  script:
+    - npm run type-check
+
+.build-kaniko:
+  before_script:
+    - mkdir -p /kaniko/.docker
+    - echo "{\"auths\":{\"$CI_REGISTRY\":{\"auth\":\"$(echo -n $CI_REGISTRY_USER:$CI_REGISTRY_PASSWORD | base64 | tr -d '\n')\"}}}" > /kaniko/.docker/config.json
+
+build-project:
+  stage: build
+  extends: [ .node-image, .npm-cache, .build-kaniko ]
+  script:
+    - echo "NUXT_RELEASE"=$CI_PIPELINE_ID >> ".env"
+    - npm run build
+    - export NUXT_RELEASE=$CI_PIPELINE_ID
+    - export NUXT_PORT=3000
+    - export EXTERNAL_PORT=6161
+    - export NUXT_API_INTERNAL_URL=$INTERNAL_API_URL
+    - export IMAGE_PREFIX=$CI_REGISTRY/$REGISTRY_PATH/alcohol-store:0.0.$CI_PIPELINE_ID
+    - /kaniko/executor --context . --dockerfile .cicd/nuxt/Dockerfile --destination "$IMAGE_PREFIX-nuxt" --log-timestamp
+    - /kaniko/executor --context . --dockerfile .cicd/nginx/Dockerfile --destination "$IMAGE_PREFIX-nginx" --log-timestamp
+
+deploy-dev:
+  stage: deploy-dev
+  image: docker:latest
+  extends:
+    - .rules_dev_stand
+  before_script:
+    - 'command -v ssh-agent >/dev/null || ( apt-get update -y && apt-get install openssh-client -y )'
+    - eval $(ssh-agent -s)
+    - echo "$SSH_KEY_NEW" | tr -d '\r' | ssh-add -
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - echo "StrictHostKeyChecking no " > ~/.ssh/config
+  script:
+    - docker context create remote --docker "host=ssh://root@$SSH_HOST"
+    - docker context use remote
+    - export NUXT_RELEASE=$CI_PIPELINE_ID
+    - export NUXT_PORT=4000
+    - export POSTFIX=nuxt-ws
+    - export EXTERNAL_PORT=6767
+    - export NUXT_API_INTERNAL_URL=$INTERNAL_API_URL
+    - export IMAGE_PREFIX=$CI_REGISTRY/$REGISTRY_PATH/alcohol-store:0.0.$CI_PIPELINE_ID
+    - export DOCKER_CONTAINER_NAME=flexmind-frontend-alcohol-store-dev-stand
+    - docker login -u "$CI_REGISTRY_USER" -p "$CI_REGISTRY_PASSWORD" $CI_REGISTRY
+    - docker --context remote compose -f docker-compose-dev-stand.yml up -d
+
+deploy-stage:
+  stage: deploy-stage
+  image: docker:latest
+  extends:
+    - .rules_stage_tag
+  before_script:
+    - 'command -v ssh-agent >/dev/null || ( apt-get update -y && apt-get install openssh-client -y )'
+    - eval $(ssh-agent -s)
+    - echo "$SSH_KEY_NEW" | tr -d '\r' | ssh-add -
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - echo "StrictHostKeyChecking no" > ~/.ssh/config
+  script:
+    - docker context create remote --docker "host=ssh://root@$SSH_HOST_STAGE_WS"
+    - docker context use remote
+    - export NUXT_RELEASE=$CI_PIPELINE_ID
+    - export NUXT_PORT=4000
+    - export POSTFIX=nuxt-ws
+    - export EXTERNAL_PORT=6767
+    - export NUXT_API_INTERNAL_URL=$INTERNAL_API_URL_STAGE
+    - export IMAGE_PREFIX=$CI_REGISTRY/$REGISTRY_PATH/alcohol-store:0.0.$CI_PIPELINE_ID
+    - export DOCKER_CONTAINER_NAME=flexmind-frontend-alcohol-store-stage-stand
+    - docker login -u "$CI_REGISTRY_USER" -p "$CI_REGISTRY_PASSWORD" $CI_REGISTRY
+    - docker --context remote compose -f docker-compose-dev-stand.yml up -d
